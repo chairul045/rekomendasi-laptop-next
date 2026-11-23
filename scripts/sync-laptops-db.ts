@@ -13,39 +13,7 @@ const prisma = new PrismaClient({
 async function main() {
   console.log('🔄 Memulai sinkronisasi database laptop...');
 
-  // 1. Update image and imageUrl paths in DB from /laptopseber/ to /lapmatch/
-  const laptops = await prisma.laptop.findMany();
-  console.log(`Ditemukan ${laptops.length} laptop di database.`);
-
-  let updatedCount = 0;
-  for (const laptop of laptops) {
-    let newImage = laptop.image;
-    let newImageUrl = laptop.imageUrl;
-    let needsUpdate = false;
-
-    if (newImage && newImage.includes('laptopseber')) {
-      newImage = newImage.replace('/laptopseber/', '/lapmatch/');
-      needsUpdate = true;
-    }
-    if (newImageUrl && newImageUrl.includes('laptopseber')) {
-      newImageUrl = newImageUrl.replace('/laptopseber/', '/lapmatch/');
-      needsUpdate = true;
-    }
-
-    if (needsUpdate) {
-      await prisma.laptop.update({
-        where: { id: laptop.id },
-        data: {
-          image: newImage,
-          imageUrl: newImageUrl,
-        },
-      });
-      updatedCount++;
-    }
-  }
-  console.log(`✅ ${updatedCount} laptop diperbarui path gambarnya (laptopseber -> lapmatch).`);
-
-  // 2. Load all laptops from final_laptops.json and insert new ones
+  // 1. Load all laptops from final_laptops.json and insert new ones
   const jsonPath = path.join(__dirname, '..', 'final_laptops.json');
   if (fs.existsSync(jsonPath)) {
     const catalogData = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
