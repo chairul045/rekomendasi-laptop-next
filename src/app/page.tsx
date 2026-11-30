@@ -11,6 +11,8 @@ import FeaturedLaptopAdBanner from '@/components/FeaturedLaptopAdBanner';
 import { getActiveBanners } from '@/lib/banner-store';
 import HomeSection from '@/components/HomeSection';
 
+export const dynamic = 'force-dynamic';
+
 export default async function HomePage() {
   let user: { id: string; email?: string; user_metadata?: Record<string, unknown> } | null = null;
   try {
