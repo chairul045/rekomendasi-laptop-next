@@ -120,27 +120,27 @@ export default function HistoryPage() {
   const hasFilter = search || peruntukan || kondisi;
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#09090d] text-zinc-100">
+    <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-[#09090d] text-slate-900 dark:text-zinc-100">
       <Navbar historyCount={meta?.total ?? consultations.length} />
 
       <main className="flex-grow max-w-6xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8 space-y-8">
         {/* Top Header */}
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 p-6 rounded-3xl bg-[#0e0e15]/80 border border-white/10 backdrop-blur-md shadow-2xl">
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 p-6 rounded-3xl bg-white dark:bg-[#0e0e15]/80 border border-slate-200 dark:border-white/10 backdrop-blur-md shadow-sm dark:shadow-2xl">
           <div className="space-y-1">
-            <div className="flex items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-mono bg-blue-950/50 text-blue-300 border border-blue-800/50">
+            <div className="flex items-center gap-2 flex-wrap">
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-mono font-semibold bg-blue-50 dark:bg-blue-950/50 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-800/50">
                 <HistoryIcon className="w-3.5 h-3.5" />
-                <span>Multi-Session History</span>
+                <span>Riwayat Pilihan Anda</span>
               </span>
-              <span className="text-xs text-zinc-400 font-mono">
-                {meta?.total ?? consultations.length} Sesi Kuisioner Tersimpan
+              <span className="text-xs text-slate-600 dark:text-zinc-400 font-mono">
+                {meta?.total ?? consultations.length} Pencarian Tersimpan
               </span>
             </div>
-            <h1 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
-              Riwayat Kuisioner & Rekomendasi
+            <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+              Riwayat Pencarian Laptop
             </h1>
-            <p className="text-xs sm:text-sm text-zinc-400">
-              Setiap kali Anda mengirimkan kuisioner, hasil analisis Lapmatch dicatat secara mandiri untuk transparansi penelusuran hasil rekomendasi.
+            <p className="text-xs sm:text-sm text-slate-600 dark:text-zinc-400">
+              Semua hasil pencarian laptop yang pernah Anda lakukan tersimpan rapi di sini agar mudah dibuka kembali.
             </p>
           </div>
           <div className="flex items-center gap-2.5">
@@ -149,13 +149,13 @@ export default function HistoryPage() {
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-gradient-to-r from-blue-600 to-sky-600 hover:from-blue-500 hover:to-sky-500 text-white font-semibold text-xs sm:text-sm transition shadow-lg shadow-blue-600/20 active:scale-[0.98]"
             >
               <Plus className="w-4 h-4" />
-              <span>Isi Kuisioner Baru</span>
+              <span>Cari Laptop Baru</span>
             </Link>
           </div>
         </div>
 
         {/* Filter & Search Bar */}
-        <div className="p-4 rounded-2xl bg-[#0e0e15]/80 border border-white/10 backdrop-blur-sm">
+        <div className="p-4 rounded-2xl bg-white dark:bg-[#0e0e15]/80 border border-slate-200 dark:border-white/10 backdrop-blur-sm shadow-xs">
           <div className="grid grid-cols-1 sm:grid-cols-12 gap-3">
             <div className="sm:col-span-5 relative">
               <input
@@ -165,10 +165,10 @@ export default function HistoryPage() {
                   setSearch(e.target.value);
                   setPage(1);
                 }}
-                placeholder="Cari label sesi atau peruntukan..."
-                className="w-full pl-9 pr-3.5 py-2.5 rounded-xl bg-zinc-950/90 border border-zinc-800 text-zinc-200 placeholder-zinc-500 text-xs focus:outline-none focus:border-cyan-400 transition"
+                placeholder="Cari nama sesi atau kebutuhan..."
+                className="w-full pl-9 pr-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-zinc-950/90 border border-slate-300 dark:border-zinc-800 text-slate-900 dark:text-zinc-200 placeholder-slate-400 dark:placeholder-zinc-500 text-xs focus:outline-none focus:border-blue-500 transition"
               />
-              <Search className="w-4 h-4 text-zinc-500 absolute left-3 top-3" />
+              <Search className="w-4 h-4 text-slate-400 dark:text-zinc-500 absolute left-3 top-3" />
             </div>
 
             <div className="sm:col-span-3">
@@ -178,10 +178,10 @@ export default function HistoryPage() {
                   setKondisi(e.target.value);
                   setPage(1);
                 }}
-                className="w-full px-3 py-2.5 rounded-xl bg-zinc-950/90 border border-zinc-800 text-zinc-300 text-xs focus:outline-none focus:border-cyan-400 transition cursor-pointer"
+                className="w-full px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-zinc-950/90 border border-slate-300 dark:border-zinc-800 text-slate-800 dark:text-zinc-300 text-xs focus:outline-none focus:border-blue-500 transition cursor-pointer"
               >
                 <option value="">Semua Kondisi</option>
-                <option value="keduanya">Keduanya (Baru & Second)</option>
+                <option value="keduanya">Baru &amp; Second</option>
                 <option value="baru">Hanya Baru</option>
                 <option value="second">Hanya Second</option>
               </select>
@@ -194,9 +194,9 @@ export default function HistoryPage() {
                   setPeruntukan(e.target.value);
                   setPage(1);
                 }}
-                className="w-full px-3 py-2.5 rounded-xl bg-zinc-950/90 border border-zinc-800 text-zinc-300 text-xs focus:outline-none focus:border-cyan-400 transition cursor-pointer"
+                className="w-full px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-zinc-950/90 border border-slate-300 dark:border-zinc-800 text-slate-800 dark:text-zinc-300 text-xs focus:outline-none focus:border-blue-500 transition cursor-pointer"
               >
-                <option value="">Semua Peruntukan</option>
+                <option value="">Semua Kebutuhan</option>
                 <option value="Kuliah">Kuliah</option>
                 <option value="Programming">Programming</option>
                 <option value="Desain Grafis">Desain Grafis</option>
@@ -267,31 +267,31 @@ export default function HistoryPage() {
               return (
                 <div
                   key={item.id}
-                  className="rounded-3xl bg-[#0e0e15]/80 border border-white/10 backdrop-blur-md p-5 flex flex-col justify-between hover:border-blue-500/40 hover:shadow-[0_0_25px_rgba(124,58,237,0.15)] transition duration-300 space-y-4"
+                  className="rounded-3xl bg-white dark:bg-[#0e0e15]/90 border border-slate-200 dark:border-white/10 backdrop-blur-md p-5 flex flex-col justify-between hover:border-blue-400 dark:hover:border-blue-500/40 hover:shadow-[0_4px_24px_rgba(37,99,235,0.12)] transition duration-300 space-y-4 shadow-xs"
                 >
                   {/* Top Info */}
-                  <div className="flex items-start justify-between gap-2 border-b border-white/10 pb-3">
-                    <div className="space-y-0.5">
+                  <div className="flex items-start justify-between gap-2 border-b border-slate-200 dark:border-white/10 pb-3">
+                    <div className="space-y-0.5 min-w-0">
                       <div className="flex items-center gap-1.5">
-                        <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                        <h3 className="text-xs font-bold text-white font-mono">
+                        <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0" />
+                        <h3 className="text-xs font-bold text-slate-900 dark:text-white font-mono truncate">
                           {item.judul ?? `Konsultasi ${item.peruntukan}`}
                         </h3>
                       </div>
-                      <p className="text-xs text-cyan-300 font-mono flex items-center gap-1">
-                        <Clock className="w-3.5 h-3.5 text-cyan-400" />
+                      <p className="text-xs text-blue-700 dark:text-cyan-300 font-mono flex items-center gap-1 font-medium">
+                        <Clock className="w-3.5 h-3.5 text-blue-600 dark:text-cyan-400 shrink-0" />
                         <span>{dateFormatted}</span>
                       </p>
                     </div>
-                    <span className="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-mono capitalize bg-blue-950/40 text-blue-300 border border-blue-800/40">
+                    <span className="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-mono font-semibold capitalize bg-blue-50 dark:bg-blue-950/50 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-800/40 shrink-0">
                       {item.peruntukan}
                     </span>
                   </div>
 
                   {/* Recommended Top Laptop with Image */}
                   <div className="space-y-2">
-                    <div className="text-xs text-zinc-400 uppercase tracking-wider font-mono">
-                      Rekomendasi Teratas:
+                    <div className="text-xs text-slate-500 dark:text-zinc-400 uppercase tracking-wider font-mono font-semibold">
+                      Pilihan Terbaik:
                     </div>
                     {laptop ? (
                       <div className="flex items-center gap-3">
@@ -299,40 +299,40 @@ export default function HistoryPage() {
                         <img
                           src={getLaptopImageUrl(laptop.brand, laptop.name, laptop.imageUrl)}
                           alt={laptop.name}
-                          className="w-12 h-12 rounded-xl object-cover border border-white/10 flex-shrink-0"
+                          className="w-12 h-12 rounded-xl object-cover border border-slate-200 dark:border-white/10 flex-shrink-0"
                           loading="lazy"
                         />
                         <div className="space-y-0.5 min-w-0">
-                          <div className="text-sm font-bold text-white leading-snug line-clamp-1">
+                          <div className="text-sm font-bold text-slate-900 dark:text-white leading-snug line-clamp-1">
                             {laptop.name}
                           </div>
                           <div className="flex items-baseline gap-2 text-xs font-mono">
-                            <span className="text-emerald-400 font-bold">
+                            <span className="text-emerald-700 dark:text-emerald-400 font-bold">
                               {formatRupiah(laptop.price)}
                             </span>
                             {best && (
-                              <span className="text-cyan-300 text-xs">
-                                Skor: <strong>{(best.nilaiV * 100).toFixed(1)}%</strong>
+                              <span className="text-blue-700 dark:text-cyan-300 text-xs font-semibold">
+                                Cocok: <strong>{(best.nilaiV * 100).toFixed(1)}%</strong>
                               </span>
                             )}
                           </div>
                         </div>
                       </div>
                     ) : (
-                      <div className="text-xs text-zinc-500 italic">Sesi telah dihitung</div>
+                      <div className="text-xs text-slate-500 dark:text-zinc-500 italic">Hasil sedang disiapkan</div>
                     )}
                   </div>
 
                   {/* Filter Parameter Badges */}
-                  <div className="pt-3 border-t border-zinc-800/60">
+                  <div className="pt-3 border-t border-slate-200 dark:border-zinc-800/60">
                     <div className="flex flex-wrap gap-1.5 text-xs">
-                      <span className="px-2.5 py-1 rounded bg-zinc-950 text-zinc-300 border border-zinc-800 text-xs">
+                      <span className="px-2.5 py-1 rounded bg-slate-100 dark:bg-zinc-950 text-slate-700 dark:text-zinc-300 border border-slate-200 dark:border-zinc-800 text-xs font-medium">
                         ðŸ’° {Number(item.budgetMin) / 1000000} - {Number(item.budgetMax) / 1000000} Jt
                       </span>
-                      <span className="px-2.5 py-1 rounded bg-zinc-950 text-zinc-300 border border-zinc-800 uppercase text-xs">
+                      <span className="px-2.5 py-1 rounded bg-slate-100 dark:bg-zinc-950 text-slate-700 dark:text-zinc-300 border border-slate-200 dark:border-zinc-800 uppercase text-xs font-medium">
                         ðŸ·ï¸ {item.kondisiPilihan}
                       </span>
-                      <span className="px-2.5 py-1 rounded bg-zinc-950 text-zinc-300 border border-zinc-800 text-xs">
+                      <span className="px-2.5 py-1 rounded bg-slate-100 dark:bg-zinc-950 text-slate-700 dark:text-zinc-300 border border-slate-200 dark:border-zinc-800 text-xs font-medium">
                         ðŸ“… {item.frekuensiMembawa ?? 'Rutin'}
                       </span>
                     </div>
@@ -352,7 +352,7 @@ export default function HistoryPage() {
                       href={`/recommendation/${item.id}`}
                       className="flex-1 min-h-[40px] py-2 px-3 rounded-xl bg-gradient-to-r from-blue-600 to-sky-600 hover:from-blue-500 hover:to-sky-500 text-white font-bold text-xs transition text-center flex items-center justify-center gap-1.5 shadow-md shadow-blue-600/20"
                     >
-                      <span>Lihat Hasil Analisis</span>
+                      <span>Lihat Hasil Rekomendasi</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>

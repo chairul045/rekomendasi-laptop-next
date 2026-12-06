@@ -215,27 +215,27 @@ function LaptopCard({
 
           {/* Score Box */}
           <div className="text-right shrink-0 p-3 rounded-2xl bg-zinc-950/70 border border-white/5">
-            <div className="text-2xl font-black font-mono text-cyan-300">
+            <div className="text-2xl font-black font-mono text-blue-700 dark:text-cyan-300">
               {scorePct}%
             </div>
-            <div className="text-xs text-zinc-400 font-mono">
-              Skor Kecocokan
+            <div className="text-xs text-slate-500 dark:text-zinc-400 font-mono">
+              Tingkat Cocok
             </div>
           </div>
         </div>
 
         {/* Score Progress Bar */}
         <div>
-          <div className="flex justify-between text-xs font-mono text-zinc-400 mb-1">
-            <span>Tingkat Kecocokan Laptop (Lapmatch Score)</span>
-            <span className="text-cyan-300 font-bold">{scorePct}%</span>
+          <div className="flex justify-between text-xs font-mono text-slate-600 dark:text-zinc-400 mb-1">
+            <span>Seberapa Cocok dengan Kebutuhan Anda</span>
+            <span className="text-blue-700 dark:text-cyan-300 font-bold">{scorePct}%</span>
           </div>
-          <div className="h-2 bg-zinc-950 rounded-full overflow-hidden border border-white/5">
+          <div className="h-2 bg-slate-200 dark:bg-zinc-950 rounded-full overflow-hidden border border-slate-200 dark:border-white/5">
             <div
               className={`h-full rounded-full transition-all duration-500 ${
                 rank === 1
                   ? 'bg-gradient-to-r from-amber-400 via-yellow-300 to-emerald-400'
-                  : 'bg-gradient-to-r from-violet-500 to-cyan-400'
+                  : 'bg-gradient-to-r from-blue-600 to-cyan-400'
               }`}
               style={{ width: `${scorePct}%` }}
             />
@@ -244,51 +244,51 @@ function LaptopCard({
 
         {/* Substandard warning if RAM < 4GB */}
         {item.laptop.ramGb != null && item.laptop.ramGb < 4 && (
-          <div className="p-2.5 rounded-xl bg-amber-950/40 border border-amber-500/40 flex items-center gap-2 text-amber-300 text-xs">
+          <div className="p-2.5 rounded-xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-500/40 flex items-center gap-2 text-amber-800 dark:text-amber-300 text-xs">
             <span>⚠️</span>
-            <span>Spesifikasi sangat rendah (RAM &lt; 4GB) — <strong>Tidak disarankan untuk perkuliahan aktif</strong>.</span>
+            <span>Spesifikasi sangat rendah (RAM &lt; 4GB) — <strong>Kurang disarankan untuk tugas kuliah berat</strong>.</span>
           </div>
         )}
 
         {/* Specs 4-Grid */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
-          <div className="p-2.5 rounded-xl bg-zinc-950/80 border border-white/5">
-            <span className="text-xs font-mono text-violet-400 block mb-0.5">RAM</span>
-            <span className="font-bold text-white text-xs">{item.laptop.ramGb != null ? `${item.laptop.ramGb} GB` : 'Data belum tersedia'}</span>
+          <div className="p-2.5 rounded-xl bg-slate-50 dark:bg-zinc-950/80 border border-slate-200 dark:border-white/5">
+            <span className="text-xs font-mono font-semibold text-blue-600 dark:text-blue-400 block mb-0.5">RAM</span>
+            <span className="font-bold text-slate-900 dark:text-white text-xs">{item.laptop.ramGb != null ? `${item.laptop.ramGb} GB` : 'Belum ada data'}</span>
           </div>
-          <div className="p-2.5 rounded-xl bg-zinc-950/80 border border-white/5">
-            <span className="text-xs font-mono text-indigo-400 block mb-0.5">Storage SSD</span>
-            <span className="font-bold text-white text-xs">{item.laptop.storageGb != null ? `${item.laptop.storageGb} GB` : 'Data belum tersedia'}</span>
+          <div className="p-2.5 rounded-xl bg-slate-50 dark:bg-zinc-950/80 border border-slate-200 dark:border-white/5">
+            <span className="text-xs font-mono font-semibold text-sky-600 dark:text-sky-400 block mb-0.5">Penyimpanan SSD</span>
+            <span className="font-bold text-slate-900 dark:text-white text-xs">{item.laptop.storageGb != null ? `${item.laptop.storageGb} GB` : 'Belum ada data'}</span>
           </div>
-          <div className="p-2.5 rounded-xl bg-zinc-950/80 border border-white/5">
-            <span className="text-xs font-mono text-amber-400 block mb-0.5">Baterai</span>
-            <span className="font-bold text-white text-xs">
+          <div className="p-2.5 rounded-xl bg-slate-50 dark:bg-zinc-950/80 border border-slate-200 dark:border-white/5">
+            <span className="text-xs font-mono font-semibold text-amber-600 dark:text-amber-400 block mb-0.5">Baterai</span>
+            <span className="font-bold text-slate-900 dark:text-white text-xs">
               {item.laptop.batteryHours != null
                 ? `${item.laptop.batteryHours} Jam`
-                : 'Data belum tersedia'}
+                : 'Belum ada data'}
             </span>
           </div>
-          <div className="p-2.5 rounded-xl bg-zinc-950/80 border border-white/5">
-            <span className="text-xs font-mono text-pink-400 block mb-0.5">Bobot</span>
-            <span className="font-bold text-white text-xs">
+          <div className="p-2.5 rounded-xl bg-slate-50 dark:bg-zinc-950/80 border border-slate-200 dark:border-white/5">
+            <span className="text-xs font-mono font-semibold text-teal-600 dark:text-teal-400 block mb-0.5">Berat</span>
+            <span className="font-bold text-slate-900 dark:text-white text-xs">
               {item.laptop.weightKg != null
                 ? `${item.laptop.weightKg} kg`
-                : 'Data belum tersedia'}
+                : 'Belum ada data'}
             </span>
           </div>
         </div>
 
         {/* AI Explanation Box */}
         {explanation && (
-          <div className="rounded-2xl bg-gradient-to-br from-violet-950/40 via-indigo-950/20 to-zinc-950 border border-blue-500/30 p-4 space-y-2 overflow-hidden">
+          <div className="rounded-2xl bg-blue-50/70 dark:bg-gradient-to-br dark:from-blue-950/40 dark:via-sky-950/20 dark:to-zinc-950 border border-blue-200 dark:border-blue-500/30 p-4 space-y-2 overflow-hidden">
             <button
               type="button"
               onClick={() => setShowExplain(!showExplain)}
-              className="w-full flex items-center justify-between text-xs font-bold text-violet-300 hover:text-white transition cursor-pointer min-h-[40px]"
+              className="w-full flex items-center justify-between text-xs font-bold text-blue-700 dark:text-blue-300 hover:text-blue-900 dark:hover:text-white transition cursor-pointer min-h-[40px]"
             >
               <div className="flex items-center gap-1.5">
-                <Sparkles className="w-3.5 h-3.5 text-cyan-300 animate-pulse" />
-                <span>Analisis & Penjelasan Naratif AI</span>
+                <Sparkles className="w-3.5 h-3.5 text-blue-600 dark:text-cyan-300 animate-pulse" />
+                <span>Kenapa Laptop Ini Cocok untuk Anda?</span>
               </div>
               <motion.div animate={{ rotate: showExplain ? 180 : 0 }} transition={{ duration: 0.2 }}>
                 <ChevronDown className="w-3.5 h-3.5" />
@@ -330,7 +330,7 @@ function LaptopCard({
                   : 'bg-zinc-900 hover:bg-zinc-800 text-zinc-200 border border-white/10'
               }`}
             >
-              <Scale className="w-4 h-4 text-violet-400" />
+              <Scale className="w-4 h-4 text-blue-600 dark:text-blue-400" />
               <span>{isComparing ? 'Dihapus dari Komparasi' : 'Bandingkan'}</span>
             </button>
           </div>
@@ -445,8 +445,8 @@ export default function RecommendationPage() {
         <Navbar />
         <main className="flex-grow flex items-center justify-center py-20">
           <div className="text-center space-y-3">
-            <div className="w-12 h-12 border-4 border-blue-500 border-t-transparent rounded-full animate-spin mx-auto shadow-[0_0_25px_rgba(124,58,237,0.5)]" />
-            <p className="text-sm font-semibold text-white">Menganalisis rekomendasi Lapmatch...</p>
+            <div className="w-12 h-12 border-4 border-blue-500 border-t-transparent rounded-full animate-spin mx-auto shadow-[0_0_25px_rgba(37,99,235,0.4)]" />
+            <p className="text-sm font-semibold text-slate-900 dark:text-white">Menyiapkan pilihan laptop terbaik untuk Anda...</p>
             <p className="text-xs text-zinc-400">Harap tunggu sebentar</p>
           </div>
         </main>
@@ -495,13 +495,13 @@ export default function RecommendationPage() {
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-6 border-b border-zinc-800">
           <div>
             <div className="flex flex-wrap items-center gap-2 mb-2">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono bg-emerald-950/50 text-emerald-400 border border-emerald-800/50 shadow-[0_0_15px_rgba(16,185,129,0.2)]">
-                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                Pencocokan Lapmatch & Analisis AI Selesai
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-semibold bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-800/50">
+                <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+                Hasil Rekomendasi Siap
               </span>
-              <span className="text-xs text-cyan-300 font-mono flex items-center gap-1 px-2.5 py-1 rounded-full bg-cyan-950/40 border border-cyan-800/40">
-                <Clock className="w-3.5 h-3.5 text-cyan-400" />
-                <span>Tanggal Pengisian: <strong>{dateFormatted}</strong></span>
+              <span className="text-xs text-blue-700 dark:text-cyan-300 font-mono flex items-center gap-1 px-2.5 py-1 rounded-full bg-blue-50 dark:bg-cyan-950/40 border border-blue-200 dark:border-cyan-800/40">
+                <Clock className="w-3.5 h-3.5 text-blue-600 dark:text-cyan-400" />
+                <span>Tanggal: <strong>{dateFormatted}</strong></span>
               </span>
             </div>
             <h1 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
@@ -514,7 +514,7 @@ export default function RecommendationPage() {
             <button
               type="button"
               onClick={handlePrint}
-              className="px-3.5 py-2 rounded-xl bg-violet-600/20 hover:bg-violet-600/30 text-violet-300 border border-blue-500/40 text-xs font-bold transition flex items-center gap-1.5 cursor-pointer shadow-sm"
+              className="px-3.5 py-2 rounded-xl bg-blue-50 dark:bg-blue-600/20 hover:bg-blue-100 dark:hover:bg-blue-600/30 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-500/40 text-xs font-bold transition flex items-center gap-1.5 cursor-pointer shadow-sm"
               title="Cetak atau Simpan sebagai PDF"
             >
               <Printer className="w-3.5 h-3.5" />
@@ -525,11 +525,11 @@ export default function RecommendationPage() {
             <button
               type="button"
               onClick={() => setShowTopsisModal(true)}
-              className="px-3.5 py-2 rounded-xl bg-cyan-600/20 hover:bg-cyan-600/30 text-cyan-300 border border-cyan-500/40 text-xs font-bold transition flex items-center gap-1.5 cursor-pointer shadow-sm"
-              title="Buka transparansi perhitungan matriks TOPSIS"
+              className="px-3.5 py-2 rounded-xl bg-sky-50 dark:bg-cyan-600/20 hover:bg-sky-100 dark:hover:bg-cyan-600/30 text-sky-700 dark:text-cyan-300 border border-sky-200 dark:border-cyan-500/40 text-xs font-bold transition flex items-center gap-1.5 cursor-pointer shadow-sm"
+              title="Lihat rincian cara perhitungan skor"
             >
               <Calculator className="w-3.5 h-3.5" />
-              <span>Detail Langkah TOPSIS</span>
+              <span>Cara Hitung Skor</span>
             </button>
 
             <Link
@@ -592,12 +592,12 @@ export default function RecommendationPage() {
             <div className="p-6 rounded-3xl bg-[#0e0e15]/90 border border-white/10 backdrop-blur-md space-y-4 shadow-xl">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/10 pb-3">
                 <div>
-                  <h3 className="text-xs font-mono font-bold text-white uppercase tracking-wider flex items-center gap-2">
-                    <Sparkles className="w-4 h-4 text-amber-400" />
-                    <span>Transparansi Bobot ROC (Rank Order Centroid)</span>
+                  <h3 className="text-xs font-mono font-bold text-slate-900 dark:text-white uppercase tracking-wider flex items-center gap-2">
+                    <Sparkles className="w-4 h-4 text-amber-500" />
+                    <span>Prioritas Pilihan Anda</span>
                   </h3>
-                  <p className="text-[11px] text-zinc-400 mt-0.5">
-                    Bagaimana tingkat kepentingan kriteria Anda dikonversi menjadi bobot persentase matematis.
+                  <p className="text-[11px] text-slate-600 dark:text-zinc-400 mt-0.5">
+                    Urutan hal yang paling Anda utamakan dalam memilih laptop beserta persentase pengaruhnya.
                   </p>
                 </div>
                 <div className="flex items-center gap-2">
@@ -661,16 +661,15 @@ export default function RecommendationPage() {
 
               {/* Penjelasan Intuitif Sederhana (Highlight Prioritas 1) */}
               {topPriority && (
-                <div className="p-4 rounded-2xl bg-gradient-to-r from-violet-950/40 via-zinc-950 to-cyan-950/30 border border-blue-500/20 text-xs space-y-2">
+                <div className="p-4 rounded-2xl bg-blue-50 dark:bg-gradient-to-r dark:from-blue-950/40 dark:via-zinc-950 dark:to-cyan-950/30 border border-blue-200 dark:border-blue-500/20 text-xs space-y-2">
                   <div className="flex items-center gap-2">
                     <span className="text-base">💡</span>
-                    <h4 className="font-bold text-white text-xs sm:text-sm">
-                      Mengapa &ldquo;{topPriority.kriteria.nama}&rdquo; Berbobot Paling Besar ({(topPriority.bobot * 100).toFixed(1)}%)?
+                    <h4 className="font-bold text-slate-900 dark:text-white text-xs sm:text-sm">
+                      Kenapa &ldquo;{topPriority.kriteria.nama}&rdquo; Paling Berpengaruh ({(topPriority.bobot * 100).toFixed(1)}%)?
                     </h4>
                   </div>
-                  <p className="text-zinc-300 leading-relaxed text-[11px] sm:text-xs">
-                    Kriteria <strong className="text-cyan-300">{topPriority.kriteria.nama}</strong> memperoleh porsi bobot paling besar yaitu <strong className="text-emerald-400">{(topPriority.bobot * 100).toFixed(1)}%</strong> karena kriteria ini berada di <strong className="text-amber-300">Peringkat #1 (Prioritas Utama)</strong> berdasarkan preferensi kuesioner Anda.
-                    Metode ilmiah <strong className="text-white">Rank Order Centroid (ROC)</strong> memastikan kriteria peringkat pertama memiliki pengaruh paling dominan dalam menyaring laptop terbaik, disusul prioritas #2 (~24.2%), #3 (~15.8%), hingga kriteria terendah (~2.8%).
+                  <p className="text-slate-700 dark:text-zinc-300 leading-relaxed text-[11px] sm:text-xs">
+                    Karena Anda memilih <strong className="text-blue-700 dark:text-cyan-300">{topPriority.kriteria.nama}</strong> sebagai <strong className="text-amber-700 dark:text-amber-300">Prioritas #1</strong>, sistem memberi pengaruh terbesar (<strong className="text-emerald-700 dark:text-emerald-400">{(topPriority.bobot * 100).toFixed(1)}%</strong>) pada kriteria ini saat mencari laptop yang paling pas untuk Anda.
                   </p>
                 </div>
               )}
@@ -791,9 +790,9 @@ export default function RecommendationPage() {
                     Tidak ditemukan unit {activeTab === 'baru' ? 'laptop baru' : 'laptop second'} dalam rentang budget {formatRupiah(jawaban.budgetMin)} - {formatRupiah(jawaban.budgetMax)} dengan filter merek saat ini.
                   </p>
                 </div>
-                <div className="p-3 rounded-2xl bg-violet-950/30 border border-blue-500/20 max-w-md mx-auto text-xs text-violet-300 text-left space-y-1">
-                  <span className="font-bold text-white block">💡 Saran untuk Anda:</span>
-                  <ul className="list-disc list-inside space-y-0.5 text-zinc-300">
+                <div className="p-3 rounded-2xl bg-blue-50 dark:bg-blue-950/30 border border-blue-200 dark:border-blue-500/20 max-w-md mx-auto text-xs text-blue-800 dark:text-blue-300 text-left space-y-1">
+                  <span className="font-bold text-slate-900 dark:text-white block">💡 Saran untuk Anda:</span>
+                  <ul className="list-disc list-inside space-y-0.5 text-slate-700 dark:text-zinc-300">
                     <li>Coba perlebar rentang anggaran (naikkan batas maksimal).</li>
                     <li>Ubah filter merek menjadi &quot;Semua Merek&quot; agar lebih banyak opsi tersedia.</li>
                     <li>Periksa tab kondisi lainnya di atas ({activeTab === 'baru' ? 'Laptop Second' : 'Laptop Baru'}).</li>
@@ -802,7 +801,7 @@ export default function RecommendationPage() {
                 <div className="pt-2">
                   <Link
                     href="/questionnaire"
-                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 text-white font-bold text-xs transition shadow-md shadow-violet-600/20 min-h-[40px]"
+                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-gradient-to-r from-blue-600 to-sky-600 hover:from-blue-500 hover:to-sky-500 text-white font-bold text-xs transition shadow-md shadow-blue-600/20 min-h-[40px]"
                   >
                     <RotateCcw className="w-3.5 h-3.5" />
                     <span>Ubah Kriteria Kuisioner</span>
@@ -820,11 +819,11 @@ export default function RecommendationPage() {
               <MessageSquare className="w-5 h-5 text-amber-300" />
             </div>
             <div>
-              <h3 className="text-base sm:text-lg font-bold text-white">
-                Evaluasi Kepuasan Rekomendasi
+              <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+                Bagaimana Menurut Anda Hasil Ini?
               </h3>
-              <p className="text-xs text-zinc-400">
-                Bantu evaluasi dan akurasi sistem SPK Lapmatch dengan memberikan penilaian singkat terhadap hasil ini.
+              <p className="text-xs text-slate-600 dark:text-zinc-400">
+                Beri penilaian singkat agar rekomendasi kami makin akurat untuk Anda.
               </p>
             </div>
           </div>
@@ -907,9 +906,9 @@ export default function RecommendationPage() {
               <div className="flex justify-end">
                 <button
                   type="submit"
-                  className="px-5 py-2.5 rounded-xl bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 text-white font-bold text-xs transition shadow-md active:scale-95"
+                  className="px-5 py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-sky-600 hover:from-blue-500 hover:to-sky-500 text-white font-bold text-xs transition shadow-md active:scale-95 cursor-pointer"
                 >
-                  Kirim Evaluasi Sistem
+                  Kirim Penilaian
                 </button>
               </div>
             </form>
@@ -919,7 +918,7 @@ export default function RecommendationPage() {
 
       {/* Floating Comparison Action Bar */}
       {comparingLaptops.length > 0 && (
-        <div className="fixed bottom-6 left-1/2 -translate-x-1/2 z-40 bg-[#0e0e15]/95 border border-white/20 backdrop-blur-2xl rounded-2xl p-3 px-5 shadow-2xl flex items-center gap-4 animate-fadeIn">
+        <div className="fixed bottom-20 md:bottom-6 left-1/2 -translate-x-1/2 z-40 bg-white/95 dark:bg-[#0e0e15]/95 border border-slate-200 dark:border-white/20 backdrop-blur-2xl rounded-2xl p-3 px-5 shadow-2xl flex items-center gap-4 animate-fadeIn">
           <div className="flex items-center gap-2">
             <Scale className="w-4 h-4 text-cyan-300" />
             <span className="text-xs font-bold text-white">
