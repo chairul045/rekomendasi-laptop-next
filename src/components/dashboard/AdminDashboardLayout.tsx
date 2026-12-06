@@ -88,7 +88,7 @@ export default function AdminDashboardLayout({
         {/* Brand Header */}
         <div className="p-5 border-b border-slate-200 dark:border-slate-800">
           <Link href="/" className="flex items-center gap-3 group">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 p-0.5 shadow-sm group-hover:shadow-md transition duration-200 shrink-0">
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-blue-700 p-0.5 shadow-sm group-hover:shadow-md transition duration-200 shrink-0">
               <div className="w-full h-full bg-white dark:bg-[#0f172a] rounded-[10px] flex items-center justify-center p-1">
                 <img src="/logo.svg" alt="Lapmatch" className="w-full h-full object-contain" />
               </div>
@@ -151,7 +151,7 @@ export default function AdminDashboardLayout({
         <div className="p-4 border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900/60">
           <div className="flex items-center justify-between gap-3">
             <div className="flex items-center gap-2.5 min-w-0">
-              <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 p-[1px] shrink-0">
+              <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-blue-600 to-blue-700 p-[1px] shrink-0">
                 <div className="w-full h-full rounded-xl bg-white dark:bg-slate-900 flex items-center justify-center text-xs font-bold font-mono text-blue-700 dark:text-blue-300">
                   {adminName ? adminName.substring(0, 2).toUpperCase() : 'AD'}
                 </div>

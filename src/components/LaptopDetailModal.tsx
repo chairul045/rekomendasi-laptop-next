@@ -65,7 +65,7 @@ export default function LaptopDetailModal({
           onClick={(e) => e.stopPropagation()}
         >
         {/* Top Accent Line: Navy & Blue */}
-        <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-blue-700 via-indigo-600 to-blue-500" />
+        <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-blue-700 via-blue-500 to-cyan-500" />
 
         {/* Action Controls (Favorite & Close) */}
         <div className="absolute top-5 right-5 flex items-center gap-2">
@@ -163,7 +163,7 @@ export default function LaptopDetailModal({
 
             {/* Storage */}
             <div className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 space-y-1">
-              <span className="text-xs text-indigo-600 font-semibold flex items-center gap-1.5">
+              <span className="text-xs text-blue-600 font-semibold flex items-center gap-1.5">
                 <HardDrive className="w-3.5 h-3.5" />
                 <span>Penyimpanan SSD</span>
               </span>

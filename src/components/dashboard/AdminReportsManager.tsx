@@ -178,7 +178,7 @@ export default function AdminReportsManager() {
         </div>
 
         <div className="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 space-y-2 shadow-xs">
-          <span className="text-xs font-mono font-bold text-indigo-600 dark:text-indigo-400 uppercase">Sheet 2</span>
+          <span className="text-xs font-mono font-bold text-blue-600 dark:text-blue-400 uppercase">Sheet 2</span>
           <h3 className="text-base font-bold text-slate-900 dark:text-white">Akun Pengguna Terdaftar</h3>
           <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
             Mencakup profil nama mahasiswa/user, alamat email, role akun, tanggal bergabung, dan frekuensi konsultasi.

@@ -101,14 +101,14 @@ export default function ServiceLaptopPage() {
 
       <main className="flex-grow max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8 sm:py-10 space-y-8">
         {/* ====== IKLAN SERVICE BANNER DI ATAS (21st.dev Style) ====== */}
-        <div id="iklan-lapmatch" className="relative overflow-hidden rounded-3xl bg-white dark:bg-zinc-950 text-zinc-900 dark:text-white p-6 sm:p-10 shadow-xl dark:shadow-2xl border border-slate-200 dark:border-violet-500/30">
+        <div id="iklan-lapmatch" className="relative overflow-hidden rounded-3xl bg-white dark:bg-zinc-950 text-zinc-900 dark:text-white p-6 sm:p-10 shadow-xl dark:shadow-2xl border border-slate-200 dark:border-blue-500/30">
           {/* Ambient decorative lighting & grid backdrop (dark only) */}
           <div className="absolute inset-0 bg-grid-pattern opacity-40 pointer-events-none hidden dark:block" />
           <div className="absolute -top-24 -right-24 w-96 h-96 bg-cyan-500/20 rounded-full blur-[100px] pointer-events-none hidden dark:block" />
-          <div className="absolute -bottom-24 -left-24 w-96 h-96 bg-violet-600/25 rounded-full blur-[100px] pointer-events-none hidden dark:block" />
+          <div className="absolute -bottom-24 -left-24 w-96 h-96 bg-blue-600/25 rounded-full blur-[100px] pointer-events-none hidden dark:block" />
 
           {/* Top highlight beam */}
-          <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-violet-500 via-cyan-500 to-indigo-500 pointer-events-none" />
+          <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-blue-600 via-cyan-500 to-sky-500 pointer-events-none" />
 
           <div className="relative z-10 grid lg:grid-cols-12 gap-8 items-center">
             {/* Left Column: Headline & Value Proposition */}
@@ -251,7 +251,7 @@ export default function ServiceLaptopPage() {
                 <Cpu className="w-5 h-5 text-cyan-600 dark:text-cyan-400" />
                 <span>Simulasi Diagnosa Kerusakan</span>
                 {selectedProblems.length > 0 && (
-                  <span className="px-2 py-0.5 rounded-full text-xs font-mono font-bold bg-violet-600 text-white">
+                  <span className="px-2 py-0.5 rounded-full text-xs font-mono font-bold bg-blue-600 text-white">
                     {selectedProblems.length} Gejala Dipilih
                   </span>
                 )}
@@ -288,24 +288,24 @@ export default function ServiceLaptopPage() {
                     onClick={() => handleTogglePreset(problem)}
                     className={`p-3 rounded-2xl text-xs font-medium transition-all cursor-pointer text-left flex items-start justify-between gap-2 ${
                       isSelected
-                        ? 'bg-violet-600 text-white shadow-md ring-2 ring-violet-400/50'
+                        ? 'bg-blue-600 text-white shadow-md ring-2 ring-blue-400/50'
                         : 'bg-slate-50 hover:bg-slate-100 dark:bg-zinc-900/80 dark:hover:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-slate-200 dark:border-white/10'
                     }`}
                   >
                     <div>
                       <div className="font-bold">{problem.symptom.split('/')[0]}</div>
-                      <div className={`text-[11px] mt-0.5 ${isSelected ? 'text-violet-100' : 'text-zinc-500'}`}>
+                      <div className={`text-[11px] mt-0.5 ${isSelected ? 'text-blue-100' : 'text-zinc-500'}`}>
                         {problem.category}
                       </div>
                     </div>
                     <div
                       className={`w-5 h-5 rounded-lg flex items-center justify-center shrink-0 text-xs ${
                         isSelected
-                          ? 'bg-white text-violet-700 font-bold'
+                          ? 'bg-white text-blue-700 font-bold'
                           : 'border border-slate-300 dark:border-white/20 text-transparent'
                       }`}
                     >
-                      ✓
+                      âœ“
                     </div>
                   </button>
                 );
@@ -316,7 +316,7 @@ export default function ServiceLaptopPage() {
           {/* Form Ketik Masalah Sendiri */}
           <form onSubmit={handleCustomDiagnosis} className="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-zinc-950/70 border border-slate-200 dark:border-white/10 space-y-3">
             <span className="text-xs font-bold text-zinc-900 dark:text-white flex items-center gap-2">
-              <Sparkles className="w-4 h-4 text-violet-600 dark:text-violet-400" />
+              <Sparkles className="w-4 h-4 text-blue-600 dark:text-blue-400" />
               <span>Atau Tambahkan Keluhan Masalah Lainnya:</span>
             </span>
 
@@ -329,7 +329,7 @@ export default function ServiceLaptopPage() {
                 value={customInput}
                 onChange={(e) => setCustomInput(e.target.value)}
                 placeholder="Contoh: Laptop mati total pas dicolok casan, layar bergaris, atau engsel goyang"
-                className="w-full px-3.5 py-2.5 rounded-xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-white/10 text-xs text-zinc-900 dark:text-white placeholder-zinc-400 focus:outline-none focus:border-violet-500 font-sans"
+                className="w-full px-3.5 py-2.5 rounded-xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-white/10 text-xs text-zinc-900 dark:text-white placeholder-zinc-400 focus:outline-none focus:border-blue-500 font-sans"
               />
             </div>
 
@@ -339,12 +339,12 @@ export default function ServiceLaptopPage() {
                 value={customBrand}
                 onChange={(e) => setCustomBrand(e.target.value)}
                 placeholder="Merek & Tipe Laptop (Opsional, contoh: Lenovo ThinkPad T480)"
-                className="w-full sm:w-2/3 px-3.5 py-2 rounded-xl bg-white dark:bg-zinc-900/60 border border-slate-200 dark:border-white/10 text-xs text-zinc-900 dark:text-white placeholder-zinc-400 focus:outline-none focus:border-violet-500"
+                className="w-full sm:w-2/3 px-3.5 py-2 rounded-xl bg-white dark:bg-zinc-900/60 border border-slate-200 dark:border-white/10 text-xs text-zinc-900 dark:text-white placeholder-zinc-400 focus:outline-none focus:border-blue-500"
               />
 
               <button
                 type="submit"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-violet-600 hover:bg-violet-700 text-white font-bold text-xs transition active:scale-95 cursor-pointer shrink-0"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs transition active:scale-95 cursor-pointer shrink-0"
               >
                 <Send className="w-3.5 h-3.5" />
                 <span>Tambahkan Masalah</span>
@@ -361,18 +361,18 @@ export default function ServiceLaptopPage() {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -8 }}
                 transition={{ duration: 0.25, ease: 'easeOut' }}
-                className="p-5 sm:p-6 rounded-2xl bg-slate-50 dark:bg-zinc-950/80 border border-violet-500/40 space-y-5"
+                className="p-5 sm:p-6 rounded-2xl bg-slate-50 dark:bg-zinc-950/80 border border-blue-500/40 space-y-5"
               >
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-200 dark:border-white/10 pb-3">
                   <div>
-                    <span className="text-[11px] font-mono uppercase text-violet-600 dark:text-violet-400 font-bold tracking-wider">
+                    <span className="text-[11px] font-mono uppercase text-blue-600 dark:text-blue-400 font-bold tracking-wider">
                       Hasil Analisis Terpadu ({selectedProblems.length} Kendala)
                     </span>
                     <div className="flex flex-wrap items-center gap-1.5 mt-1.5">
                       {selectedProblems.map((p) => (
                         <span
                           key={p.id}
-                          className="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl text-xs font-semibold bg-violet-100 dark:bg-violet-950/50 text-violet-800 dark:text-violet-200 border border-violet-300 dark:border-violet-800/60"
+                          className="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl text-xs font-semibold bg-blue-100 dark:bg-blue-950/50 text-blue-800 dark:text-blue-200 border border-blue-300 dark:border-blue-800/60"
                         >
                           <span>{p.symptom}</span>
                           <button

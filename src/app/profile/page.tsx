@@ -50,7 +50,7 @@ const getRoleInfo = (role?: string) => {
   if (r === 'admin') {
     return {
       label: 'Administrator',
-      icon: '🛡️',
+      icon: 'ðŸ›¡ï¸',
       color: 'bg-amber-500/20 text-amber-300 border-amber-500/30',
       dot: 'bg-amber-400',
     };
@@ -58,7 +58,7 @@ const getRoleInfo = (role?: string) => {
   if (r === 'mahasiswa') {
     return {
       label: 'Mahasiswa',
-      icon: '🎓',
+      icon: 'ðŸŽ“',
       color: 'bg-cyan-500/20 text-cyan-300 border-cyan-500/30',
       dot: 'bg-cyan-400',
     };
@@ -66,7 +66,7 @@ const getRoleInfo = (role?: string) => {
   if (r === 'pelajar') {
     return {
       label: 'Pelajar (SMA / SMK)',
-      icon: '🎒',
+      icon: 'ðŸŽ’',
       color: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/30',
       dot: 'bg-emerald-400',
     };
@@ -74,22 +74,22 @@ const getRoleInfo = (role?: string) => {
   if (r === 'pekerja' || r === 'profesional') {
     return {
       label: 'Pekerja / Profesional',
-      icon: '💼',
-      color: 'bg-indigo-500/20 text-indigo-300 border-indigo-500/30',
-      dot: 'bg-indigo-400',
+      icon: 'ðŸ’¼',
+      color: 'bg-blue-500/20 text-blue-300 border-blue-500/30',
+      dot: 'bg-blue-400',
     };
   }
   if (r === 'dosen') {
     return {
       label: 'Dosen / Tenaga Pendidik',
-      icon: '👨‍🏫',
-      color: 'bg-purple-500/20 text-purple-300 border-purple-500/30',
-      dot: 'bg-purple-400',
+      icon: 'ðŸ‘¨â€ðŸ«',
+      color: 'bg-blue-500/20 text-blue-300 border-blue-500/30',
+      dot: 'bg-blue-400',
     };
   }
   return {
     label: role ? role.charAt(0).toUpperCase() + role.slice(1) : 'Umum',
-    icon: '👤',
+    icon: 'ðŸ‘¤',
     color: 'bg-zinc-500/20 text-zinc-300 border-zinc-500/30',
     dot: 'bg-zinc-400',
   };
@@ -195,7 +195,7 @@ export default function ProfilePage() {
       const updated = await res.json();
       setProfile((prev) => (prev ? { ...prev, name: updated.name } : prev));
       setEditingName(false);
-      toast.success('Nama akun berhasil diperbarui! 🎉');
+      toast.success('Nama akun berhasil diperbarui! ðŸŽ‰');
     } catch {
       toast.error('Terjadi kesalahan saat menyimpan nama.');
     } finally {
@@ -238,7 +238,7 @@ export default function ProfilePage() {
       setProfile((prev) => (prev ? { ...prev, role: updated.role } : prev));
       setEditingRole(false);
       setCustomRoleInput('');
-      toast.success('Status / profesi berhasil diperbarui! 🎉');
+      toast.success('Status / profesi berhasil diperbarui! ðŸŽ‰');
     } catch {
       toast.error('Terjadi kesalahan saat menyimpan status/profesi.');
     } finally {
@@ -295,7 +295,7 @@ export default function ProfilePage() {
       <div className="min-h-screen flex flex-col bg-[#09090d] text-zinc-100">
         <Navbar />
         <main className="flex-grow flex items-center justify-center py-20">
-          <div className="w-10 h-10 border-4 border-violet-500 border-t-transparent rounded-full animate-spin" />
+          <div className="w-10 h-10 border-4 border-blue-500 border-t-transparent rounded-full animate-spin" />
         </main>
         <Footer />
       </div>
@@ -329,7 +329,7 @@ export default function ProfilePage() {
         {/* Profile Card Banner */}
         <div className="rounded-3xl bg-[#0e0e15]/80 border border-white/10 backdrop-blur-xl overflow-hidden shadow-2xl">
           {/* Header Banner Accent */}
-          <div className="h-28 bg-gradient-to-r from-violet-600 via-indigo-600 to-cyan-500 relative">
+          <div className="h-28 bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-500 relative">
             <div className="absolute inset-0 bg-black/20" />
             <div className="absolute top-4 right-4 flex items-center gap-2">
               {(() => {
@@ -441,10 +441,10 @@ export default function ProfilePage() {
 
                     <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
                       {[
-                        { id: 'mahasiswa', label: '🎓 Mahasiswa' },
-                        { id: 'pelajar', label: '🎒 Pelajar' },
-                        { id: 'pekerja', label: '💼 Pekerja' },
-                        { id: 'dosen', label: '👨‍🏫 Dosen/Guru' },
+                        { id: 'mahasiswa', label: 'ðŸŽ“ Mahasiswa' },
+                        { id: 'pelajar', label: 'ðŸŽ’ Pelajar' },
+                        { id: 'pekerja', label: 'ðŸ’¼ Pekerja' },
+                        { id: 'dosen', label: 'ðŸ‘¨â€ðŸ« Dosen/Guru' },
                       ].map((item) => (
                         <button
                           key={item.id}
@@ -479,7 +479,7 @@ export default function ProfilePage() {
                         type="button"
                         disabled={savingRole || !customRoleInput.trim()}
                         onClick={() => handleSaveRole(customRoleInput.trim())}
-                        className="px-3.5 py-2 rounded-xl bg-gradient-to-r from-violet-600 to-cyan-500 text-xs font-bold text-white hover:opacity-90 disabled:opacity-40 cursor-pointer"
+                        className="px-3.5 py-2 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-500 text-xs font-bold text-white hover:opacity-90 disabled:opacity-40 cursor-pointer"
                       >
                         {savingRole ? 'Menyimpan...' : 'Simpan'}
                       </button>
@@ -500,7 +500,7 @@ export default function ProfilePage() {
             {/* Email & Info Grid */}
             <div className="mt-5 pt-4 border-t border-white/10 grid sm:grid-cols-2 gap-3 text-xs text-zinc-300">
               <div className="flex items-center gap-2">
-                <Mail className="w-4 h-4 text-violet-400" />
+                <Mail className="w-4 h-4 text-blue-400" />
                 <span>Email: <strong className="text-white">{profile.email}</strong></span>
               </div>
               <div className="flex items-center gap-2 font-mono">
@@ -515,7 +515,7 @@ export default function ProfilePage() {
         <div className="rounded-3xl bg-[#0e0e15]/80 border border-white/10 backdrop-blur-md p-6 space-y-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <div className="w-9 h-9 rounded-xl bg-violet-600/20 border border-violet-500/30 flex items-center justify-center text-violet-300">
+              <div className="w-9 h-9 rounded-xl bg-blue-600/20 border border-blue-500/30 flex items-center justify-center text-blue-300">
                 <KeyRound className="w-4 h-4" />
               </div>
               <div>
@@ -563,7 +563,7 @@ export default function ProfilePage() {
                 <button
                   type="submit"
                   disabled={changingPassword}
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 text-white font-bold text-xs transition disabled:opacity-50 cursor-pointer shadow-lg shadow-violet-600/20 min-h-[40px]"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-sky-600 hover:from-blue-500 hover:to-sky-500 text-white font-bold text-xs transition disabled:opacity-50 cursor-pointer shadow-lg shadow-blue-600/20 min-h-[40px]"
                 >
                   <Lock className="w-3.5 h-3.5" />
                   <span>{changingPassword ? 'Memperbarui...' : 'Simpan Password Baru'}</span>
@@ -578,7 +578,7 @@ export default function ProfilePage() {
           <div className="p-6 rounded-3xl bg-[#0e0e15]/80 border border-white/10 backdrop-blur-md">
             <div className="flex items-center justify-between text-xs text-zinc-400 mb-2">
               <span className="font-mono uppercase text-xs">Total Sesi Kuisioner</span>
-              <ClipboardList className="w-4 h-4 text-violet-400" />
+              <ClipboardList className="w-4 h-4 text-blue-400" />
             </div>
             <div className="text-3xl font-black text-white font-mono">
               {profile.stats.totalKonsultasi}
@@ -660,7 +660,7 @@ export default function ProfilePage() {
           <div className="grid sm:grid-cols-2 gap-3">
             <Link
               href="/questionnaire"
-              className="p-4 rounded-2xl bg-zinc-950/70 border border-white/5 hover:border-violet-500/40 transition flex items-center justify-between group min-h-[44px]"
+              className="p-4 rounded-2xl bg-zinc-950/70 border border-white/5 hover:border-blue-500/40 transition flex items-center justify-between group min-h-[44px]"
             >
               <div>
                 <p className="font-bold text-sm text-white group-hover:text-cyan-300 transition">
@@ -673,7 +673,7 @@ export default function ProfilePage() {
 
             <Link
               href="/history"
-              className="p-4 rounded-2xl bg-zinc-950/70 border border-white/5 hover:border-violet-500/40 transition flex items-center justify-between group min-h-[44px]"
+              className="p-4 rounded-2xl bg-zinc-950/70 border border-white/5 hover:border-blue-500/40 transition flex items-center justify-between group min-h-[44px]"
             >
               <div>
                 <p className="font-bold text-sm text-white group-hover:text-cyan-300 transition">

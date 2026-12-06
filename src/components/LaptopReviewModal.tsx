@@ -50,7 +50,7 @@ export default function LaptopReviewModal({
         throw new Error('Gagal menyimpan ulasan ke server');
       }
 
-      toast.success('Terima kasih! Ulasan & rating Anda berhasil disimpan. ⭐');
+      toast.success('Terima kasih! Ulasan & rating Anda berhasil disimpan. â­');
       onSubmitSuccess?.();
       onClose();
     } catch {
@@ -95,7 +95,7 @@ export default function LaptopReviewModal({
           className="relative w-full max-w-lg bg-[#0e0e15] border border-white/15 rounded-3xl p-6 sm:p-7 shadow-2xl z-10 space-y-5"
         >
           {/* Top Bar Accent */}
-          <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-amber-400 via-violet-500 to-cyan-400 rounded-t-3xl" />
+          <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-amber-400 via-blue-500 to-cyan-400 rounded-t-3xl" />
 
           {/* Close button */}
           <button
@@ -107,7 +107,7 @@ export default function LaptopReviewModal({
           </button>
 
           <div>
-            <span className="text-[10px] font-mono font-bold uppercase px-2.5 py-0.5 rounded-full bg-violet-500/20 text-violet-300 border border-violet-500/30">
+            <span className="text-[10px] font-mono font-bold uppercase px-2.5 py-0.5 rounded-full bg-blue-500/20 text-blue-300 border border-blue-500/30">
               {laptop.brand}
             </span>
             <h3 className="text-base sm:text-lg font-bold text-white mt-1.5 leading-snug">
@@ -162,7 +162,7 @@ export default function LaptopReviewModal({
                 onChange={(e) => setComment(e.target.value)}
                 placeholder="Bagikan kesan kamu tentang keyboard, kecepatan prosesor, daya tahan baterai, atau bobot saat dibawa kuliah..."
                 rows={4}
-                className="w-full p-3 rounded-2xl bg-zinc-950/90 border border-white/10 text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-violet-500 transition resize-none"
+                className="w-full p-3 rounded-2xl bg-zinc-950/90 border border-white/10 text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-blue-500 transition resize-none"
               />
             </div>
 
@@ -178,7 +178,7 @@ export default function LaptopReviewModal({
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-gradient-to-r from-violet-600 via-indigo-600 to-cyan-500 hover:from-violet-500 hover:to-cyan-400 shadow-md transition disabled:opacity-50 cursor-pointer"
+                className="px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-500 hover:from-blue-500 hover:to-cyan-400 shadow-md transition disabled:opacity-50 cursor-pointer"
               >
                 {isSubmitting ? 'Menyimpan...' : 'Kirim Ulasan'}
               </button>

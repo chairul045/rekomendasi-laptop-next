@@ -25,7 +25,7 @@ export default function KebijakanPrivasiPage() {
 
         <div className="p-8 sm:p-10 rounded-3xl bg-[#0e0e15]/90 border border-white/10 shadow-2xl space-y-6">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-violet-600/20 text-violet-400 flex items-center justify-center border border-violet-500/30">
+            <div className="w-10 h-10 rounded-xl bg-blue-600/20 text-blue-400 flex items-center justify-center border border-blue-500/30">
               <Shield className="w-5 h-5" />
             </div>
             <div>

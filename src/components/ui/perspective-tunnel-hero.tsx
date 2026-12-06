@@ -151,7 +151,7 @@ function TunnelCard({ card, progress, pointer, total, stage }: TunnelCardProps) 
             }}
             className="pointer-events-auto absolute left-1/2 top-1/2 aspect-[4/5] will-change-transform select-none cursor-pointer"
         >
-            <div className="group relative h-full w-full overflow-hidden rounded-2xl bg-neutral-200 dark:bg-neutral-900 shadow-2xl shadow-neutral-950/20 dark:shadow-black/90 ring-1 ring-black/10 dark:ring-white/15 transition-all duration-500 hover:ring-indigo-500/70 dark:hover:ring-indigo-400/70 hover:shadow-indigo-500/25">
+            <div className="group relative h-full w-full overflow-hidden rounded-2xl bg-neutral-200 dark:bg-neutral-900 shadow-2xl shadow-neutral-950/20 dark:shadow-black/90 ring-1 ring-black/10 dark:ring-white/15 transition-all duration-500 hover:ring-blue-500/70 dark:hover:ring-blue-400/70 hover:shadow-blue-500/25">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                     src={card.item.src}
@@ -248,11 +248,11 @@ export default function PerspectiveTunnelHero({
             }}
         >
             {/* Immersive Background Grid & Glow */}
-            <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(#1e1b4b_1px,transparent_1px)] [background-size:28px_28px] [mask-image:radial-gradient(ellipse_70%_70%_at_50%_50%,#000_60%,transparent_100%)] opacity-65" />
-            <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(99,102,241,0.2)_0%,transparent_75%)]" />
+            <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(#1e3a8a_1px,transparent_1px)] [background-size:28px_28px] [mask-image:radial-gradient(ellipse_70%_70%_at_50%_50%,#000_60%,transparent_100%)] opacity-65" />
+            <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(37,99,235,0.2)_0%,transparent_75%)]" />
 
             {/* Depth Ring Guides */}
-            <div className="pointer-events-none absolute h-[48vmin] w-[48vmin] rounded-full border border-indigo-500/20" />
+            <div className="pointer-events-none absolute h-[48vmin] w-[48vmin] rounded-full border border-blue-500/20" />
             <div className="pointer-events-none absolute h-[76vmin] w-[76vmin] rounded-full border border-dashed border-white/10" />
 
             {/* Central Anchor Typography */}
@@ -279,7 +279,7 @@ export default function PerspectiveTunnelHero({
                 className="pointer-events-none absolute bottom-8 z-20 flex flex-col items-center gap-2 text-xs font-mono uppercase tracking-[0.3em] text-neutral-400"
             >
                 <span>{scrollPromptText}</span>
-                <div className="h-6 w-px bg-gradient-to-b from-indigo-500 to-transparent" />
+                <div className="h-6 w-px bg-gradient-to-b from-blue-500 to-transparent" />
             </motion.div>
 
             {/* 3D Z-Space Plane */}

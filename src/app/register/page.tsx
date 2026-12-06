@@ -51,7 +51,7 @@ const ROLE_OPTIONS = [
     badge: 'Karir',
     desc: 'Untuk produktivitas kerja kantor, software engineer, desain grafis, bisnis & freelance.',
     icon: Briefcase,
-    gradient: 'from-indigo-500/20 via-violet-500/10 to-transparent border-indigo-500/30 text-indigo-300',
+    gradient: 'from-blue-500/20 via-sky-500/10 to-transparent border-blue-500/30 text-blue-300',
   },
   {
     id: 'dosen',
@@ -59,7 +59,7 @@ const ROLE_OPTIONS = [
     badge: 'Akademik',
     desc: 'Untuk kegiatan pengajaran, penelitian, evaluasi akademik, dan presentasi kuliah.',
     icon: Award,
-    gradient: 'from-purple-500/20 via-pink-500/10 to-transparent border-purple-500/30 text-purple-300',
+    gradient: 'from-blue-500/20 via-cyan-500/10 to-transparent border-blue-500/30 text-blue-300',
   },
   {
     id: 'umum',
@@ -210,7 +210,7 @@ export default function RegisterPage() {
       }
 
       if (!signInError) {
-        toast.success(`Pendaftaran berhasil sebagai ${finalRole}! Mengalihkan... 👋`);
+        toast.success(`Pendaftaran berhasil sebagai ${finalRole}! Mengalihkan... ðŸ‘‹`);
         window.location.href = callbackUrl;
       } else {
         toast.success('Akun berhasil dibuat! Silakan masuk.');
@@ -225,14 +225,14 @@ export default function RegisterPage() {
 
   return (
     <div className="min-h-screen flex flex-col justify-between bg-[#09090d] text-zinc-100 py-8 px-4 relative">
-      <div className="fixed top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-gradient-to-b from-violet-600/15 via-indigo-600/10 to-transparent blur-[120px] pointer-events-none -z-10" />
+      <div className="fixed top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-gradient-to-b from-blue-600/15 via-sky-600/10 to-transparent blur-[120px] pointer-events-none -z-10" />
 
       <main className="flex-1 flex items-center justify-center my-auto">
         <div className="w-full max-w-lg relative">
-          <div className="absolute -inset-1 bg-gradient-to-r from-violet-600 via-indigo-600 to-cyan-500 rounded-3xl blur-xl opacity-20" />
+          <div className="absolute -inset-1 bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-500 rounded-3xl blur-xl opacity-20" />
 
           <div className="relative p-6 sm:p-8 rounded-3xl bg-[#0e0e15]/95 border border-white/10 shadow-2xl backdrop-blur-2xl">
-            <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-violet-500 via-indigo-500 to-cyan-400 rounded-t-3xl" />
+            <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-blue-500 via-sky-500 to-cyan-400 rounded-t-3xl" />
 
             {/* Stepper Header */}
             <div className="flex items-center justify-between mb-6 pb-4 border-b border-white/[0.08]">
@@ -380,7 +380,7 @@ export default function RegisterPage() {
                 {/* Status Terpilih */}
                 <div className="flex items-center justify-between p-3 rounded-2xl bg-zinc-950/80 border border-white/10 mb-4">
                   <div className="flex items-center gap-2.5">
-                    <div className="w-8 h-8 rounded-xl bg-violet-600/20 border border-violet-500/30 flex items-center justify-center text-cyan-300">
+                    <div className="w-8 h-8 rounded-xl bg-blue-600/20 border border-blue-500/30 flex items-center justify-center text-cyan-300">
                       <currentRoleObj.icon className="w-4 h-4" />
                     </div>
                     <div>
@@ -507,7 +507,7 @@ export default function RegisterPage() {
                         loading={loading}
                         loadingText="Mendaftarkan Akun..."
                       >
-                        Daftar Sekarang →
+                        Daftar Sekarang â†’
                       </AuthButton>
                     </div>
                   </div>

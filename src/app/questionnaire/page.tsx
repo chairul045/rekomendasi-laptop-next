@@ -27,7 +27,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import { createClient } from '@/lib/supabase/client';
 
-// ── Kriteria Standar SPK ──────────────────────────────────────────────────────
+// â”€â”€ Kriteria Standar SPK â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 const PERUNTUKAN_PRESETS: Record<string, string[]> = {
   Kuliah: ['C1', 'C5', 'C6', 'C3', 'C4', 'C2'],
   Programming: ['C3', 'C2', 'C4', 'C5', 'C6', 'C1'],
@@ -78,31 +78,31 @@ const BUDGET_RECOMMENDATIONS = [
 const PERUNTUKAN_OPTIONS = [
   {
     value: 'Kuliah',
-    emoji: '📚',
+    emoji: 'ðŸ“š',
     title: 'Kuliah & Tugas Harian',
     desc: 'Ketik makalah/skripsi (Word & Excel), browsing materi, Zoom kuliah online, dan presentasi.',
   },
   {
     value: 'Programming',
-    emoji: '💻',
+    emoji: 'ðŸ’»',
     title: 'Programming & Koding',
     desc: 'VS Code, web & mobile development, Python, Git, Docker, dan kompilasi software.',
   },
   {
     value: 'Desain Grafis',
-    emoji: '🎨',
+    emoji: 'ðŸŽ¨',
     title: 'Desain Grafis & Edit Video',
     desc: 'Photoshop, Illustrator, Canva, Figma, Premiere Pro, dan pembuatan konten kreatif.',
   },
   {
     value: 'Gaming',
-    emoji: '🎮',
+    emoji: 'ðŸŽ®',
     title: 'Gaming & Render 3D',
     desc: 'Main game online lancar, simulasi, rendering 3D Blender, AutoCAD, dan grafis berat.',
   },
   {
     value: 'Bisnis',
-    emoji: '💼',
+    emoji: 'ðŸ’¼',
     title: 'Bisnis & Kerja Fleksibel',
     desc: 'Baterai tahan lama, bodi tipis ringan, meeting di mana saja, dan multitasking lancar.',
   },
@@ -112,25 +112,25 @@ const PERUNTUKAN_OPTIONS = [
 const FREKUENSI_PEMAKAIAN_OPTIONS = [
   {
     value: '1 - 2 hari seminggu',
-    emoji: '☕',
+    emoji: 'â˜•',
     title: '1 - 2 Hari Seminggu',
     desc: 'Penggunaan santai atau sesekali saat ada tugas tertentu.',
   },
   {
     value: '3 - 4 hari seminggu',
-    emoji: '📖',
+    emoji: 'ðŸ“–',
     title: '3 - 4 Hari Seminggu',
     desc: 'Penggunaan sedang beberapa hari dalam seminggu untuk kuliah dan belajar.',
   },
   {
     value: '5 - 6 hari seminggu',
-    emoji: '🚀',
+    emoji: 'ðŸš€',
     title: '5 - 6 Hari Seminggu',
     desc: 'Hampir setiap hari untuk rutinitas kuliah, praktikum, dan mengerjakan tugas.',
   },
   {
     value: 'Setiap hari (7 hari)',
-    emoji: '⚡',
+    emoji: 'âš¡',
     title: 'Setiap Hari (7 Hari)',
     desc: 'Penggunaan aktif dan intensif setiap hari dengan jam terbang tinggi.',
   },
@@ -148,7 +148,7 @@ function formatRupiahShort(amount: number): string {
   }).format(amount);
 }
 
-// ── Main Page Content ─────────────────────────────────────────────────────────
+// â”€â”€ Main Page Content â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
 interface GuestLaptopItem {
   peringkat: number;
@@ -292,14 +292,14 @@ function QuestionnaireContent() {
   const handleTogglePeruntukan = (val: string) => {
     if (selectedPeruntukan.includes(val)) {
       if (selectedPeruntukan.length === 1) {
-        toast('Pilih minimal 1 kebutuhan utama.', { icon: 'ℹ️' });
+        toast('Pilih minimal 1 kebutuhan utama.', { icon: 'â„¹ï¸' });
         return;
       }
       setSelectedPeruntukan(selectedPeruntukan.filter((item) => item !== val));
     } else {
       if (selectedPeruntukan.length >= 2) {
         toast('Maksimal memilih 2 kebutuhan utama agar rekomendasi tetap fokus.', {
-          icon: '💡',
+          icon: 'ðŸ’¡',
         });
         return;
       }
@@ -433,7 +433,7 @@ function QuestionnaireContent() {
         <Navbar user={null} />
         <main className="flex-grow flex items-center justify-center p-8">
           <div className="flex items-center gap-3 text-sm text-zinc-500">
-            <span className="w-5 h-5 border-2 border-violet-500 border-t-transparent rounded-full animate-spin" />
+            <span className="w-5 h-5 border-2 border-blue-500 border-t-transparent rounded-full animate-spin" />
             <span>Memeriksa status akun...</span>
           </div>
         </main>
@@ -450,7 +450,7 @@ function QuestionnaireContent() {
 
         <main className="flex-grow max-w-5xl lg:max-w-6xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8 sm:py-10 space-y-8">
           <div className="text-center space-y-2 max-w-2xl mx-auto">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-bold bg-violet-500/10 text-violet-700 dark:text-violet-300 border border-violet-500/30">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-bold bg-blue-500/10 text-blue-700 dark:text-blue-300 border border-blue-500/30">
               <Sparkles className="w-3.5 h-3.5 text-cyan-400" />
               <span>Hasil Rekomendasi Laptop Pilihan</span>
             </span>
@@ -473,7 +473,7 @@ function QuestionnaireContent() {
                   key={laptop.id}
                   className={`p-6 rounded-3xl bg-white dark:bg-[#0e0e15] border transition shadow-sm space-y-4 flex flex-col justify-between ${
                     isTop
-                      ? 'border-violet-500 ring-2 ring-violet-500/20 shadow-violet-500/10'
+                      ? 'border-blue-500 ring-2 ring-blue-500/20 shadow-blue-500/10'
                       : 'border-slate-200 dark:border-white/10'
                   }`}
                 >
@@ -486,7 +486,7 @@ function QuestionnaireContent() {
                             : 'bg-slate-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300'
                         }`}
                       >
-                        {isTop ? '🥇 #1 Rekomendasi Utama' : `Peringkat #${item.peringkat}`}
+                        {isTop ? 'ðŸ¥‡ #1 Rekomendasi Utama' : `Peringkat #${item.peringkat}`}
                       </span>
                       <span className="text-[11px] font-mono text-zinc-500">
                         Skor: {(item.skor * 100).toFixed(1)}%
@@ -504,7 +504,7 @@ function QuestionnaireContent() {
                     </div>
 
                     <div>
-                      <span className="text-[10px] font-mono uppercase text-violet-600 dark:text-violet-400 font-bold">
+                      <span className="text-[10px] font-mono uppercase text-blue-600 dark:text-blue-400 font-bold">
                         {laptop.brand}
                       </span>
                       <h3 className="font-bold text-sm text-zinc-900 dark:text-white line-clamp-2 mt-0.5">
@@ -561,7 +561,7 @@ function QuestionnaireContent() {
               </button>
               <Link
                 href="/register"
-                className="px-5 py-2.5 rounded-xl bg-violet-600 hover:bg-violet-700 text-white text-xs font-bold transition shadow-sm"
+                className="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition shadow-sm"
               >
                 Daftar Akun
               </Link>
@@ -587,13 +587,13 @@ function QuestionnaireContent() {
               onClick={() => setShowExplanation(false)}
               className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-zinc-900 dark:hover:bg-zinc-800 text-zinc-800 dark:text-zinc-200 text-xs font-semibold border border-slate-200 dark:border-white/10 transition cursor-pointer"
             >
-              ← Kembali ke Pengisian Kuesioner
+              â† Kembali ke Pengisian Kuesioner
             </button>
           </div>
 
           {/* Hero Header Penjelasan */}
           <div className="text-center space-y-3 max-w-2xl mx-auto">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-semibold bg-violet-500/10 text-violet-700 dark:text-violet-300 border border-violet-500/30">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-semibold bg-blue-500/10 text-blue-700 dark:text-blue-300 border border-blue-500/30">
               <Sparkles className="w-3.5 h-3.5" />
               <span>Panduan Kuesioner Rekomendasi Laptop</span>
             </div>
@@ -617,7 +617,7 @@ function QuestionnaireContent() {
               { num: '5', title: 'Frekuensi Pakai', desc: 'Menilai prioritas baterai dan bobot portabel.' },
             ].map((p) => (
               <div key={p.num} className="p-4 rounded-2xl bg-slate-50 dark:bg-zinc-900/60 border border-slate-200 dark:border-white/10 space-y-1.5">
-                <div className="w-7 h-7 rounded-lg bg-violet-600/10 text-violet-600 dark:text-violet-400 font-bold font-mono flex items-center justify-center text-xs">
+                <div className="w-7 h-7 rounded-lg bg-blue-600/10 text-blue-600 dark:text-blue-400 font-bold font-mono flex items-center justify-center text-xs">
                   {p.num}
                 </div>
                 <h3 className="text-xs font-bold text-zinc-900 dark:text-white">{p.title}</h3>
@@ -631,7 +631,7 @@ function QuestionnaireContent() {
             <button
               type="button"
               onClick={() => setShowExplanation(false)}
-              className="inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-2xl bg-gradient-to-r from-violet-600 via-indigo-600 to-cyan-500 hover:from-violet-500 hover:to-cyan-400 text-white font-extrabold text-sm shadow-lg shadow-violet-600/25 transition active:scale-95 cursor-pointer"
+              className="inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-2xl bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-500 hover:from-blue-500 hover:to-cyan-400 text-white font-extrabold text-sm shadow-lg shadow-blue-600/25 transition active:scale-95 cursor-pointer"
             >
               <Sparkles className="w-4 h-4 text-cyan-300" />
               <span>Mulai Kuesioner Sekarang (5 Soal Cepat)</span>
@@ -655,7 +655,7 @@ function QuestionnaireContent() {
         <div className="p-4 sm:p-5 rounded-3xl bg-slate-50 dark:bg-zinc-900/60 border border-slate-200 dark:border-white/10 space-y-3">
           <div className="flex items-center justify-between text-xs">
             <div className="flex items-center gap-2">
-              <span className="font-mono font-bold px-2.5 py-0.5 rounded-full bg-violet-600/10 text-violet-600 dark:text-violet-400 border border-violet-500/20">
+              <span className="font-mono font-bold px-2.5 py-0.5 rounded-full bg-blue-600/10 text-blue-600 dark:text-blue-400 border border-blue-500/20">
                 Soal {currentStep} dari {TOTAL_STEPS}
               </span>
               <span className="text-zinc-500 dark:text-zinc-400 font-medium hidden sm:inline">
@@ -680,7 +680,7 @@ function QuestionnaireContent() {
           {/* Animated Progress Bar */}
           <div className="w-full h-2 rounded-full bg-slate-200 dark:bg-zinc-800 overflow-hidden">
             <motion.div
-              className="h-full bg-gradient-to-r from-violet-600 via-indigo-600 to-cyan-500"
+              className="h-full bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-500"
               initial={false}
               animate={{ width: `${(currentStep / TOTAL_STEPS) * 100}%` }}
               transition={{ duration: 0.35, ease: 'easeInOut' }}
@@ -702,7 +702,7 @@ function QuestionnaireContent() {
                   disabled={stepNum > currentStep}
                   className={`flex items-center gap-1 text-[11px] font-mono transition ${
                     isCurrent
-                      ? 'text-violet-600 dark:text-violet-400 font-bold'
+                      ? 'text-blue-600 dark:text-blue-400 font-bold'
                       : isPast
                       ? 'text-emerald-600 dark:text-emerald-400 font-semibold cursor-pointer'
                       : 'text-zinc-400 cursor-not-allowed opacity-60'
@@ -711,13 +711,13 @@ function QuestionnaireContent() {
                   <span
                     className={`w-5 h-5 rounded-full flex items-center justify-center text-[10px] font-bold ${
                       isCurrent
-                        ? 'bg-violet-600 text-white'
+                        ? 'bg-blue-600 text-white'
                         : isPast
                         ? 'bg-emerald-500 text-white'
                         : 'bg-slate-200 dark:bg-zinc-800 text-zinc-500'
                     }`}
                   >
-                    {isPast ? '✓' : stepNum}
+                    {isPast ? 'âœ“' : stepNum}
                   </span>
                   <span className="hidden sm:inline">Soal {stepNum}</span>
                 </button>
@@ -729,7 +729,7 @@ function QuestionnaireContent() {
         {/* Wizard Form Container */}
         <form onSubmit={handleSubmit}>
           <AnimatePresence mode="wait">
-            {/* ── SOAL 1: ANGGARAN (BUDGET) ── */}
+            {/* â”€â”€ SOAL 1: ANGGARAN (BUDGET) â”€â”€ */}
             {currentStep === 1 && (
               <motion.div
                 key="step-1"
@@ -740,7 +740,7 @@ function QuestionnaireContent() {
                 className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#0e0e15]/90 border border-slate-200 dark:border-white/10 shadow-sm space-y-6"
               >
                 <div className="space-y-1">
-                  <span className="text-xs font-mono font-bold text-violet-600 dark:text-violet-400 uppercase">
+                  <span className="text-xs font-mono font-bold text-blue-600 dark:text-blue-400 uppercase">
                     Pertanyaan #1
                   </span>
                   <h2 className="text-lg sm:text-2xl font-black text-zinc-900 dark:text-white">
@@ -769,17 +769,17 @@ function QuestionnaireContent() {
                           }}
                           className={`p-3.5 rounded-2xl border text-left transition cursor-pointer flex flex-col justify-between ${
                             isSelected
-                              ? 'bg-violet-50 dark:bg-violet-950/40 border-violet-600 ring-2 ring-violet-500/30'
+                              ? 'bg-blue-50 dark:bg-blue-950/40 border-blue-600 ring-2 ring-blue-500/30'
                               : 'border-slate-200 dark:border-zinc-800 bg-slate-50/50 dark:bg-zinc-900/40 hover:border-slate-300 text-zinc-600 dark:text-zinc-400'
                           }`}
                         >
                           <div className="flex items-center justify-between">
-                            <span className={`text-xs font-bold ${isSelected ? 'text-violet-700 dark:text-white' : 'text-zinc-800 dark:text-zinc-200'}`}>
+                            <span className={`text-xs font-bold ${isSelected ? 'text-blue-700 dark:text-white' : 'text-zinc-800 dark:text-zinc-200'}`}>
                               {preset.label}
                             </span>
                             {isSelected && (
-                              <div className="w-4 h-4 rounded-full bg-violet-600 text-white flex items-center justify-center text-[10px]">
-                                ✓
+                              <div className="w-4 h-4 rounded-full bg-blue-600 text-white flex items-center justify-center text-[10px]">
+                                âœ“
                               </div>
                             )}
                           </div>
@@ -797,8 +797,8 @@ function QuestionnaireContent() {
                       <Sliders className="w-3.5 h-3.5 text-cyan-600 dark:text-cyan-400" />
                       <span>Atur Rentang Anggaran Sendiri:</span>
                     </span>
-                    <span className="text-xs font-mono font-bold text-violet-600 dark:text-cyan-400">
-                      {formatRupiahShort(budgetMin)} – {formatRupiahShort(budgetMax)}
+                    <span className="text-xs font-mono font-bold text-blue-600 dark:text-cyan-400">
+                      {formatRupiahShort(budgetMin)} â€“ {formatRupiahShort(budgetMax)}
                     </span>
                   </div>
 
@@ -811,7 +811,7 @@ function QuestionnaireContent() {
                         onChange={(e) => setBudgetMin(Number(e.target.value))}
                         step="500000"
                         min="0"
-                        className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 font-mono text-xs text-zinc-900 dark:text-white focus:outline-none focus:border-violet-500"
+                        className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 font-mono text-xs text-zinc-900 dark:text-white focus:outline-none focus:border-blue-500"
                       />
                     </div>
                     <div className="space-y-1">
@@ -822,14 +822,14 @@ function QuestionnaireContent() {
                         onChange={(e) => setBudgetMax(Number(e.target.value))}
                         step="500000"
                         min="0"
-                        className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 font-mono text-xs text-zinc-900 dark:text-white focus:outline-none focus:border-violet-500"
+                        className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 font-mono text-xs text-zinc-900 dark:text-white focus:outline-none focus:border-blue-500"
                       />
                     </div>
                   </div>
 
                   {budgetError && (
                     <div className="p-3 rounded-xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-500/30 text-rose-600 dark:text-rose-300 text-xs flex items-center gap-2">
-                      <span>⚠️ {budgetError}</span>
+                      <span>âš ï¸ {budgetError}</span>
                     </div>
                   )}
                 </div>
@@ -839,7 +839,7 @@ function QuestionnaireContent() {
                   <button
                     type="button"
                     onClick={handleNextStep}
-                    className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-violet-600 hover:bg-violet-700 text-white font-bold text-xs sm:text-sm shadow-sm transition active:scale-95 cursor-pointer"
+                    className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs sm:text-sm shadow-sm transition active:scale-95 cursor-pointer"
                   >
                     <span>Lanjut ke Soal 2</span>
                     <ArrowRight className="w-4 h-4" />
@@ -848,7 +848,7 @@ function QuestionnaireContent() {
               </motion.div>
             )}
 
-            {/* ── SOAL 2: KEBUTUHAN PENGGUNAAN UTAMA ── */}
+            {/* â”€â”€ SOAL 2: KEBUTUHAN PENGGUNAAN UTAMA â”€â”€ */}
             {currentStep === 2 && (
               <motion.div
                 key="step-2"
@@ -860,7 +860,7 @@ function QuestionnaireContent() {
               >
                 <div className="space-y-1">
                   <div className="flex items-center justify-between">
-                    <span className="text-xs font-mono font-bold text-violet-600 dark:text-violet-400 uppercase">
+                    <span className="text-xs font-mono font-bold text-blue-600 dark:text-blue-400 uppercase">
                       Pertanyaan #2
                     </span>
                     <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-cyan-50 dark:bg-cyan-950/50 text-cyan-700 dark:text-cyan-300 border border-cyan-200 dark:border-cyan-800/40">
@@ -885,20 +885,20 @@ function QuestionnaireContent() {
                         onClick={() => handleTogglePeruntukan(opt.value)}
                         className={`p-4 rounded-2xl border text-left transition cursor-pointer flex items-start gap-3.5 ${
                           isSelected
-                            ? 'bg-violet-50 dark:bg-violet-950/40 border-violet-600 ring-2 ring-violet-500/30'
+                            ? 'bg-blue-50 dark:bg-blue-950/40 border-blue-600 ring-2 ring-blue-500/30'
                             : 'border-slate-200 dark:border-zinc-800 bg-slate-50/50 dark:bg-zinc-900/40 hover:border-slate-300 text-zinc-600 dark:text-zinc-400'
                         }`}
                       >
                         <span className="text-2xl shrink-0 mt-0.5">{opt.emoji}</span>
                         <div className="flex-1 min-w-0">
                           <div className="flex items-center justify-between">
-                            <span className={`text-xs sm:text-sm font-bold ${isSelected ? 'text-violet-700 dark:text-white' : 'text-zinc-800 dark:text-zinc-200'}`}>
+                            <span className={`text-xs sm:text-sm font-bold ${isSelected ? 'text-blue-700 dark:text-white' : 'text-zinc-800 dark:text-zinc-200'}`}>
                               {opt.title}
                             </span>
                             <div
                               className={`w-5 h-5 rounded-lg border flex items-center justify-center shrink-0 transition ${
                                 isSelected
-                                  ? 'border-violet-600 bg-violet-600 text-white'
+                                  ? 'border-blue-600 bg-blue-600 text-white'
                                   : 'border-slate-300 dark:border-zinc-700 bg-white dark:bg-zinc-900'
                               }`}
                             >
@@ -926,7 +926,7 @@ function QuestionnaireContent() {
                   <button
                     type="button"
                     onClick={handleNextStep}
-                    className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-violet-600 hover:bg-violet-700 text-white font-bold text-xs sm:text-sm shadow-sm transition active:scale-95 cursor-pointer"
+                    className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs sm:text-sm shadow-sm transition active:scale-95 cursor-pointer"
                   >
                     <span>Lanjut ke Soal 3</span>
                     <ArrowRight className="w-4 h-4" />
@@ -935,7 +935,7 @@ function QuestionnaireContent() {
               </motion.div>
             )}
 
-            {/* ── SOAL 3: KONDISI LAPTOP ── */}
+            {/* â”€â”€ SOAL 3: KONDISI LAPTOP â”€â”€ */}
             {currentStep === 3 && (
               <motion.div
                 key="step-3"
@@ -946,7 +946,7 @@ function QuestionnaireContent() {
                 className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#0e0e15]/90 border border-slate-200 dark:border-white/10 shadow-sm space-y-6"
               >
                 <div className="space-y-1">
-                  <span className="text-xs font-mono font-bold text-violet-600 dark:text-violet-400 uppercase">
+                  <span className="text-xs font-mono font-bold text-blue-600 dark:text-blue-400 uppercase">
                     Pertanyaan #3
                   </span>
                   <h2 className="text-lg sm:text-2xl font-black text-zinc-900 dark:text-white">
@@ -961,17 +961,17 @@ function QuestionnaireContent() {
                   {[
                     {
                       value: 'keduanya',
-                      label: '✨ Bebas (Baru & Second)',
+                      label: 'âœ¨ Bebas (Baru & Second)',
                       sub: 'Tampilkan alternatif baru maupun second terbaik yang masuk anggaran.',
                     },
                     {
                       value: 'baru',
-                      label: '📦 Hanya Baru',
+                      label: 'ðŸ“¦ Hanya Baru',
                       sub: 'Kondisi segel dengan garansi resmi distributor resmi.',
                     },
                     {
                       value: 'second',
-                      label: '🔄 Hanya Bekas / Second',
+                      label: 'ðŸ”„ Hanya Bekas / Second',
                       sub: 'Spesifikasi lebih tinggi dengan harga yang jauh lebih hemat.',
                     },
                   ].map((opt) => {
@@ -983,11 +983,11 @@ function QuestionnaireContent() {
                         onClick={() => setKondisiPilihan(opt.value as 'baru' | 'second' | 'keduanya')}
                         className={`p-4 rounded-2xl border text-center transition cursor-pointer flex flex-col justify-between ${
                           isSelected
-                            ? 'bg-violet-50 dark:bg-violet-950/40 border-violet-600 ring-2 ring-violet-500/30'
+                            ? 'bg-blue-50 dark:bg-blue-950/40 border-blue-600 ring-2 ring-blue-500/30'
                             : 'border-slate-200 dark:border-zinc-800 bg-slate-50/50 dark:bg-zinc-900/40 hover:border-slate-300 text-zinc-600 dark:text-zinc-400'
                         }`}
                       >
-                        <div className={`text-xs sm:text-sm font-bold ${isSelected ? 'text-violet-700 dark:text-white' : 'text-zinc-800 dark:text-zinc-200'}`}>
+                        <div className={`text-xs sm:text-sm font-bold ${isSelected ? 'text-blue-700 dark:text-white' : 'text-zinc-800 dark:text-zinc-200'}`}>
                           {opt.label}
                         </div>
                         <div className="text-[11px] text-zinc-500 mt-2 leading-relaxed">{opt.sub}</div>
@@ -1010,7 +1010,7 @@ function QuestionnaireContent() {
                   <button
                     type="button"
                     onClick={handleNextStep}
-                    className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-violet-600 hover:bg-violet-700 text-white font-bold text-xs sm:text-sm shadow-sm transition active:scale-95 cursor-pointer"
+                    className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs sm:text-sm shadow-sm transition active:scale-95 cursor-pointer"
                   >
                     <span>Lanjut ke Soal 4</span>
                     <ArrowRight className="w-4 h-4" />
@@ -1019,7 +1019,7 @@ function QuestionnaireContent() {
               </motion.div>
             )}
 
-            {/* ── SOAL 4: PREFERENSI MEREK ── */}
+            {/* â”€â”€ SOAL 4: PREFERENSI MEREK â”€â”€ */}
             {currentStep === 4 && (
               <motion.div
                 key="step-4"
@@ -1030,7 +1030,7 @@ function QuestionnaireContent() {
                 className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#0e0e15]/90 border border-slate-200 dark:border-white/10 shadow-sm space-y-6"
               >
                 <div className="space-y-1">
-                  <span className="text-xs font-mono font-bold text-violet-600 dark:text-violet-400 uppercase">
+                  <span className="text-xs font-mono font-bold text-blue-600 dark:text-blue-400 uppercase">
                     Pertanyaan #4
                   </span>
                   <h2 className="text-lg sm:text-2xl font-black text-zinc-900 dark:text-white">
@@ -1047,11 +1047,11 @@ function QuestionnaireContent() {
                     onClick={() => toggleBrand('semua')}
                     className={`px-4 py-2.5 rounded-xl border text-xs font-bold transition cursor-pointer ${
                       selectedBrands.includes('semua')
-                        ? 'bg-violet-600 text-white border-violet-600 shadow-sm'
+                        ? 'bg-blue-600 text-white border-blue-600 shadow-sm'
                         : 'border-slate-200 dark:border-zinc-800 bg-slate-50 dark:bg-zinc-900/60 text-zinc-700 dark:text-zinc-300 hover:border-slate-300'
                     }`}
                   >
-                    ✨ Semua Merek (Rekomendasi)
+                    âœ¨ Semua Merek (Rekomendasi)
                   </button>
                   {brands.map((brand) => {
                     const isSelected = selectedBrands.includes(brand);
@@ -1062,7 +1062,7 @@ function QuestionnaireContent() {
                         onClick={() => toggleBrand(brand)}
                         className={`px-3.5 py-2.5 rounded-xl border text-xs font-semibold transition cursor-pointer ${
                           isSelected
-                            ? 'bg-violet-600 text-white border-violet-600 shadow-sm'
+                            ? 'bg-blue-600 text-white border-blue-600 shadow-sm'
                             : 'border-slate-200 dark:border-zinc-800 bg-slate-50 dark:bg-zinc-900/60 text-zinc-700 dark:text-zinc-300 hover:border-slate-300'
                         }`}
                       >
@@ -1086,7 +1086,7 @@ function QuestionnaireContent() {
                   <button
                     type="button"
                     onClick={handleNextStep}
-                    className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-violet-600 hover:bg-violet-700 text-white font-bold text-xs sm:text-sm shadow-sm transition active:scale-95 cursor-pointer"
+                    className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs sm:text-sm shadow-sm transition active:scale-95 cursor-pointer"
                   >
                     <span>Lanjut ke Soal 5</span>
                     <ArrowRight className="w-4 h-4" />
@@ -1095,7 +1095,7 @@ function QuestionnaireContent() {
               </motion.div>
             )}
 
-            {/* ── SOAL 5: FREKUENSI PEMAKAIAN ── */}
+            {/* â”€â”€ SOAL 5: FREKUENSI PEMAKAIAN â”€â”€ */}
             {currentStep === 5 && (
               <motion.div
                 key="step-5"
@@ -1106,7 +1106,7 @@ function QuestionnaireContent() {
                 className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#0e0e15]/90 border border-slate-200 dark:border-white/10 shadow-sm space-y-6"
               >
                 <div className="space-y-1">
-                  <span className="text-xs font-mono font-bold text-violet-600 dark:text-violet-400 uppercase">
+                  <span className="text-xs font-mono font-bold text-blue-600 dark:text-blue-400 uppercase">
                     Pertanyaan Terakhir (#5)
                   </span>
                   <h2 className="text-lg sm:text-2xl font-black text-zinc-900 dark:text-white">
@@ -1127,19 +1127,19 @@ function QuestionnaireContent() {
                         onClick={() => setFrekuensiPemakaian(f.value)}
                         className={`p-4 rounded-2xl border text-left transition cursor-pointer flex items-start gap-3.5 ${
                           isSelected
-                            ? 'bg-violet-50 dark:bg-violet-950/40 border-violet-600 ring-2 ring-violet-500/30'
+                            ? 'bg-blue-50 dark:bg-blue-950/40 border-blue-600 ring-2 ring-blue-500/30'
                             : 'border-slate-200 dark:border-zinc-800 bg-slate-50/50 dark:bg-zinc-900/40 hover:border-slate-300 text-zinc-600 dark:text-zinc-400'
                         }`}
                       >
                         <span className="text-2xl shrink-0 mt-0.5">{f.emoji}</span>
                         <div className="flex-1 min-w-0">
                           <div className="flex items-center justify-between">
-                            <span className={`text-xs sm:text-sm font-bold ${isSelected ? 'text-violet-700 dark:text-white' : 'text-zinc-800 dark:text-zinc-200'}`}>
+                            <span className={`text-xs sm:text-sm font-bold ${isSelected ? 'text-blue-700 dark:text-white' : 'text-zinc-800 dark:text-zinc-200'}`}>
                               {f.title}
                             </span>
                             {isSelected && (
-                              <div className="w-4 h-4 rounded-full bg-violet-600 text-white flex items-center justify-center text-[10px]">
-                                ✓
+                              <div className="w-4 h-4 rounded-full bg-blue-600 text-white flex items-center justify-center text-[10px]">
+                                âœ“
                               </div>
                             )}
                           </div>
@@ -1164,7 +1164,7 @@ function QuestionnaireContent() {
                   <button
                     type="submit"
                     disabled={loading}
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-2xl bg-gradient-to-r from-violet-600 via-indigo-600 to-cyan-500 hover:from-violet-500 hover:to-cyan-400 text-white font-extrabold text-sm shadow-md transition active:scale-95 cursor-pointer disabled:opacity-50"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-2xl bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-500 hover:from-blue-500 hover:to-cyan-400 text-white font-extrabold text-sm shadow-md transition active:scale-95 cursor-pointer disabled:opacity-50"
                   >
                     {loading ? (
                       <>
@@ -1196,7 +1196,7 @@ export default function QuestionnairePage() {
       fallback={
         <div className="min-h-screen bg-white dark:bg-[#09090d] text-zinc-900 dark:text-zinc-100 flex items-center justify-center">
           <div className="flex items-center gap-3 text-sm font-medium">
-            <span className="w-5 h-5 border-2 border-violet-500 border-t-transparent rounded-full animate-spin" />
+            <span className="w-5 h-5 border-2 border-blue-500 border-t-transparent rounded-full animate-spin" />
             <span>Memuat kuesioner presisi...</span>
           </div>
         </div>

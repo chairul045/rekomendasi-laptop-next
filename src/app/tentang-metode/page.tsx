@@ -26,12 +26,12 @@ export default function TentangMetodePage() {
 
         {/* Header */}
         <div className="space-y-3 text-center sm:text-left">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono font-semibold bg-violet-950/60 text-cyan-300 border border-violet-500/30">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono font-semibold bg-blue-950/60 text-cyan-300 border border-blue-500/30">
             <Sparkles className="w-3.5 h-3.5 text-cyan-400" />
             <span>Landasan Ilmiah SPK (Decision Support System)</span>
           </div>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-            Metode <span className="text-transparent bg-clip-text bg-gradient-to-r from-violet-400 via-indigo-300 to-cyan-300">ROC &amp; TOPSIS</span>
+            Metode <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-sky-300 to-cyan-300">ROC &amp; TOPSIS</span>
           </h1>
           <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed max-w-2xl">
             Lapmatch menggabungkan dua metode multi-kriteria klasik yang saling melengkapi: <strong>Rank Order Centroid (ROC)</strong> untuk menetapkan bobot kepentingan kriteria secara objektif, dan <strong>TOPSIS</strong> untuk menghitung kedekatan relatif alternatif laptop dengan solusi ideal terbaik.
@@ -41,8 +41,8 @@ export default function TentangMetodePage() {
         {/* 1. Metode ROC Section */}
         <section className="p-6 sm:p-8 rounded-3xl bg-[#0e0e15]/90 border border-white/10 shadow-xl space-y-6">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-2xl bg-violet-600/20 text-violet-300 border border-violet-500/30">
-              <Scale className="w-5 h-5 text-violet-400" />
+            <div className="p-2.5 rounded-2xl bg-blue-600/20 text-blue-300 border border-blue-500/30">
+              <Scale className="w-5 h-5 text-blue-400" />
             </div>
             <div>
               <h2 className="text-lg sm:text-xl font-bold text-white">1. Metode Rank Order Centroid (ROC)</h2>
@@ -126,9 +126,9 @@ export default function TentangMetodePage() {
             </div>
 
             {/* Ilustrasi Mudah Dipahami: Kasus Baterai 40.83% */}
-            <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-violet-950/40 via-zinc-950 to-cyan-950/30 border border-violet-500/20 space-y-2 mt-4 text-xs">
+            <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-blue-950/40 via-zinc-950 to-cyan-950/30 border border-blue-500/20 space-y-2 mt-4 text-xs">
               <div className="flex items-center gap-2">
-                <span className="text-base">💡</span>
+                <span className="text-base">ðŸ’¡</span>
                 <h4 className="font-bold text-white text-sm">
                   Contoh Mudah: Mengapa Kriteria Baterai Bisa Berbobot ~40.8%?
                 </h4>
@@ -141,7 +141,7 @@ export default function TentangMetodePage() {
                   1. <strong>Mengapa harus ~40.8%?</strong> Agar preferensi nomor 1 Anda tidak terkalahkan oleh kriteria pelengkap lainnya. Bobot 40.83% memberi sinyal kuat kepada algoritma bahwa daya tahan baterai adalah penentu utama.
                 </p>
                 <p>
-                  2. <strong>Apa dampaknya pada laptop yang direkomendasikan?</strong> Laptop dengan baterai tahan 10–12 jam (seperti MacBook Air atau ZenBook) akan langsung melesat ke peringkat teratas, mengungguli laptop tebal bertenaga tinggi yang baterainya hanya bertahan 3 jam.
+                  2. <strong>Apa dampaknya pada laptop yang direkomendasikan?</strong> Laptop dengan baterai tahan 10â€“12 jam (seperti MacBook Air atau ZenBook) akan langsung melesat ke peringkat teratas, mengungguli laptop tebal bertenaga tinggi yang baterainya hanya bertahan 3 jam.
                 </p>
                 <p>
                   3. <strong>Bagaimana dengan kriteria lainnya?</strong> Kriteria kedua (misal: Harga) memegang 24.17% sebagai filter penyaring kedua, kriteria ketiga (misal: RAM) memegang 15.83%, dan seterusnya sampai kriteria terakhir (hanya 2.78%) yang sifatnya hanya bonus pelengkap.
@@ -171,7 +171,7 @@ export default function TentangMetodePage() {
             <div className="space-y-3 pt-2">
               <div className="p-4 rounded-2xl bg-zinc-950/80 border border-white/5 space-y-1.5">
                 <h4 className="font-bold text-white flex items-center gap-2">
-                  <span className="w-5 h-5 rounded-full bg-violet-600/30 text-violet-300 flex items-center justify-center font-mono text-xs">1</span>
+                  <span className="w-5 h-5 rounded-full bg-blue-600/30 text-blue-300 flex items-center justify-center font-mono text-xs">1</span>
                   <span>Matriks Keputusan (X) &amp; Normalisasi Vektor (R)</span>
                 </h4>
                 <p className="text-xs text-zinc-400">
@@ -184,7 +184,7 @@ export default function TentangMetodePage() {
 
               <div className="p-4 rounded-2xl bg-zinc-950/80 border border-white/5 space-y-1.5">
                 <h4 className="font-bold text-white flex items-center gap-2">
-                  <span className="w-5 h-5 rounded-full bg-violet-600/30 text-violet-300 flex items-center justify-center font-mono text-xs">2</span>
+                  <span className="w-5 h-5 rounded-full bg-blue-600/30 text-blue-300 flex items-center justify-center font-mono text-xs">2</span>
                   <span>Pembobotan Matriks Ternormalisasi (Y)</span>
                 </h4>
                 <p className="text-xs text-zinc-400">
@@ -197,7 +197,7 @@ export default function TentangMetodePage() {
 
               <div className="p-4 rounded-2xl bg-zinc-950/80 border border-white/5 space-y-1.5">
                 <h4 className="font-bold text-white flex items-center gap-2">
-                  <span className="w-5 h-5 rounded-full bg-violet-600/30 text-violet-300 flex items-center justify-center font-mono text-xs">3</span>
+                  <span className="w-5 h-5 rounded-full bg-blue-600/30 text-blue-300 flex items-center justify-center font-mono text-xs">3</span>
                   <span>Menentukan Solusi Ideal Positif (A+) &amp; Negatif (A-)</span>
                 </h4>
                 <ul className="text-xs text-zinc-400 space-y-1 list-disc list-inside">
@@ -208,7 +208,7 @@ export default function TentangMetodePage() {
 
               <div className="p-4 rounded-2xl bg-zinc-950/80 border border-white/5 space-y-1.5">
                 <h4 className="font-bold text-white flex items-center gap-2">
-                  <span className="w-5 h-5 rounded-full bg-violet-600/30 text-violet-300 flex items-center justify-center font-mono text-xs">4</span>
+                  <span className="w-5 h-5 rounded-full bg-blue-600/30 text-blue-300 flex items-center justify-center font-mono text-xs">4</span>
                   <span>Jarak Euclidean (D+ &amp; D-) dan Nilai Kecocokan (V)</span>
                 </h4>
                 <p className="text-xs text-zinc-400">
@@ -226,7 +226,7 @@ export default function TentangMetodePage() {
         </section>
 
         {/* CTA Section */}
-        <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-violet-950/40 via-indigo-950/30 to-cyan-950/40 border border-cyan-500/30 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-blue-950/40 via-sky-950/30 to-cyan-950/40 border border-cyan-500/30 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="space-y-1 text-center sm:text-left">
             <h3 className="text-base sm:text-lg font-bold text-white">Ingin Menguji Perhitungan Secara Langsung?</h3>
             <p className="text-xs text-zinc-300">
@@ -235,7 +235,7 @@ export default function TentangMetodePage() {
           </div>
           <Link
             href="/questionnaire"
-            className="px-5 py-3 rounded-2xl bg-gradient-to-r from-violet-600 via-indigo-600 to-cyan-500 hover:from-violet-500 hover:to-cyan-400 text-white font-extrabold text-xs shadow-lg transition active:scale-95 shrink-0 min-h-[44px] flex items-center gap-2"
+            className="px-5 py-3 rounded-2xl bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-500 hover:from-blue-500 hover:to-cyan-400 text-white font-extrabold text-xs shadow-lg transition active:scale-95 shrink-0 min-h-[44px] flex items-center gap-2"
           >
             <span>Mulai Kuisioner Sekarang</span>
             <ArrowRight className="w-4 h-4" />

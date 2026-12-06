@@ -6,7 +6,7 @@
   --foreground: #0f172a;
   --primary-navy: #0f172a;
   --primary-blue: #2563eb;
-  --primary-indigo: #4f46e5;
+  --primary-indigo: #2563eb;
   --bg-light-gray: #f8fafc;
   --bg-card: #ffffff;
   --border-card: #e2e8f0;
@@ -310,6 +310,10 @@ html, body {
 
 /* Mobile & Tablet adjustments */
 @media (max-width: 768px) {
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+
   .text-3xl { font-size: 1.5rem !important; line-height: 2rem !important; }
   .text-4xl { font-size: 1.875rem !important; line-height: 2.25rem !important; }
   .text-5xl { font-size: 2.25rem !important; line-height: 2.5rem !important; }

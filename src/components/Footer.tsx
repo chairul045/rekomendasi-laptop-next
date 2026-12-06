@@ -10,7 +10,7 @@ export default function Footer() {
 
   return (
     <>
-      <footer className="relative z-10 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-[#0a0f1d] py-8 text-xs text-slate-600 dark:text-slate-400 mt-auto transition-colors">
+      <footer className="relative z-10 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-[#0a0f1d] pt-8 pb-24 md:py-8 text-xs text-slate-600 dark:text-slate-400 mt-auto transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             {/* Branding & Deskripsi */}

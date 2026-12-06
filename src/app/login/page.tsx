@@ -164,7 +164,7 @@ export default function LoginPage() {
   return (
     <div className="min-h-screen flex flex-col justify-between bg-[#09090d] text-zinc-100 relative overflow-hidden">
       {/* Background ambient lighting */}
-      <div className="fixed top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-gradient-to-b from-violet-600/15 via-indigo-600/10 to-transparent blur-[120px] pointer-events-none -z-10" />
+      <div className="fixed top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-gradient-to-b from-blue-600/15 via-sky-600/10 to-transparent blur-[120px] pointer-events-none -z-10" />
 
       {/* Main Container */}
       <main className="flex-1 flex items-center justify-center px-4 py-6 sm:py-12 z-10">
@@ -173,7 +173,7 @@ export default function LoginPage() {
           {/* Kolom Kiri (Desktop): Nilai Jual Lapmatch */}
           <section className="lg:col-span-5 space-y-6 text-left hidden sm:block">
             <Link href="/" className="inline-flex items-center gap-3 group">
-              <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-violet-600 via-indigo-600 to-cyan-500 p-0.5 shadow-[0_0_25px_rgba(124,58,237,0.4)] group-hover:scale-105 transition-transform">
+              <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-blue-600 via-blue-500 to-cyan-500 p-0.5 shadow-[0_0_25px_rgba(37,99,235,0.4)] group-hover:scale-105 transition-transform">
                 <div className="w-full h-full bg-[#0e0e15] rounded-[14px] p-2 flex items-center justify-center">
                   <img src="/logo.svg" alt="Lapmatch Logo" className="w-full h-full object-contain" />
                 </div>
@@ -200,7 +200,7 @@ export default function LoginPage() {
             {/* 3 Poin Keunggulan Utama */}
             <div className="space-y-3 pt-2">
               <div className="flex items-start gap-3 p-3.5 rounded-2xl bg-zinc-950/60 border border-white/5 backdrop-blur-sm">
-                <div className="w-8 h-8 rounded-xl bg-violet-500/20 text-violet-300 flex items-center justify-center shrink-0 border border-violet-500/30">
+                <div className="w-8 h-8 rounded-xl bg-blue-500/20 text-blue-300 flex items-center justify-center shrink-0 border border-blue-500/30">
                   <BarChart3 className="w-4 h-4" />
                 </div>
                 <div>
@@ -258,11 +258,11 @@ export default function LoginPage() {
           <section className="lg:col-span-7 w-full max-w-md mx-auto">
             <div className="relative">
               {/* Glow Accent */}
-              <div className="absolute -inset-1 bg-gradient-to-r from-violet-600 via-indigo-600 to-cyan-500 rounded-3xl blur-xl opacity-25" />
+              <div className="absolute -inset-1 bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-500 rounded-3xl blur-xl opacity-25" />
 
               <div className="relative p-6 sm:p-8 rounded-3xl bg-[#0e0e15]/95 border border-white/10 shadow-2xl backdrop-blur-2xl">
                 {/* Garis Aksen Gradien Atas */}
-                <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-violet-500 via-indigo-500 to-cyan-400 rounded-t-3xl" />
+                <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-blue-500 via-sky-500 to-cyan-400 rounded-t-3xl" />
 
                 {/* Mobile Header Branding (Tampil jika layar kecil) */}
                 <div className="sm:hidden text-center mb-5">
@@ -273,7 +273,7 @@ export default function LoginPage() {
 
                 <div className="text-center sm:text-left mb-6">
                   <h2 className="text-2xl font-extrabold text-white tracking-tight">
-                    Masuk ke <span className="text-transparent bg-clip-text bg-gradient-to-r from-violet-300 via-indigo-200 to-cyan-300">Lapmatch</span>
+                    Masuk ke <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 via-sky-200 to-cyan-300">Lapmatch</span>
                   </h2>
                   <p className="text-xs text-zinc-400 mt-1">
                     Silakan masuk untuk mengakses rekomendasi dan riwayat konsultasi laptop Anda.
@@ -282,7 +282,7 @@ export default function LoginPage() {
 
                 {/* Sesi Aktif Terdeteksi Banner */}
                 {activeUserEmail && (
-                  <div className="mb-5 p-3 rounded-2xl bg-violet-950/40 border border-violet-500/30 flex items-center justify-between gap-3 text-xs">
+                  <div className="mb-5 p-3 rounded-2xl bg-blue-950/40 border border-blue-500/30 flex items-center justify-between gap-3 text-xs">
                     <div className="truncate text-zinc-300">
                       <span className="text-zinc-400 block text-[10px]">Sesi Saat Ini:</span>
                       <strong className="text-white truncate">{activeUserEmail}</strong>
@@ -290,9 +290,9 @@ export default function LoginPage() {
                     <div className="flex items-center gap-1.5 shrink-0">
                       <Link
                         href="/"
-                        className="px-2.5 py-1.5 rounded-lg bg-violet-600 hover:bg-violet-500 text-white font-semibold text-[11px] transition shadow"
+                        className="px-2.5 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-semibold text-[11px] transition shadow"
                       >
-                        Ke Dashboard →
+                        Ke Dashboard â†’
                       </Link>
                       <button
                         type="button"
@@ -349,7 +349,7 @@ export default function LoginPage() {
                       id="password"
                       label="Kata Sandi"
                       autoComplete="current-password"
-                      placeholder="••••••••"
+                      placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢"
                       error={errors.password?.message}
                       disabled={loading}
                       hint={
@@ -373,7 +373,7 @@ export default function LoginPage() {
                       <input
                         id="rememberMe"
                         type="checkbox"
-                        className="w-4 h-4 rounded bg-zinc-950 border-white/20 text-violet-600 focus:ring-violet-500 focus:ring-offset-0 focus:ring-1 cursor-pointer"
+                        className="w-4 h-4 rounded bg-zinc-950 border-white/20 text-blue-600 focus:ring-blue-500 focus:ring-offset-0 focus:ring-1 cursor-pointer"
                         {...register('rememberMe')}
                       />
                       <span>Ingat saya</span>
@@ -386,7 +386,7 @@ export default function LoginPage() {
                     loading={loading}
                     loadingText="Memverifikasi Kredensial..."
                   >
-                    Masuk Sekarang →
+                    Masuk Sekarang â†’
                   </AuthButton>
                 </form>
 
@@ -490,7 +490,7 @@ export default function LoginPage() {
                 className="flex items-center justify-between p-3.5 rounded-xl bg-emerald-950/40 border border-emerald-800/40 hover:border-emerald-600 text-emerald-200 text-xs font-semibold transition"
               >
                 <span>Bantuan Cepat via WhatsApp</span>
-                <span className="text-emerald-400 font-mono text-[11px]">Chat Sekarang →</span>
+                <span className="text-emerald-400 font-mono text-[11px]">Chat Sekarang â†’</span>
               </a>
 
               <a
@@ -498,7 +498,7 @@ export default function LoginPage() {
                 className="flex items-center justify-between p-3.5 rounded-xl bg-zinc-900 border border-white/10 hover:border-white/20 text-zinc-200 text-xs font-semibold transition"
               >
                 <span>Kirim Email Bantuan</span>
-                <span className="text-cyan-400 font-mono text-[11px]">support@lapmatch.com →</span>
+                <span className="text-cyan-400 font-mono text-[11px]">support@lapmatch.com â†’</span>
               </a>
             </div>
 

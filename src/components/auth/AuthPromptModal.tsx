@@ -79,10 +79,10 @@ export function AuthPromptProvider({ children }: { children: React.ReactNode }) 
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.94, y: 16 }}
               transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
-              className="relative w-full max-w-md bg-[#0e0e15] border border-violet-500/30 rounded-3xl p-6 sm:p-7 shadow-[0_0_50px_rgba(124,58,237,0.25)] overflow-hidden z-10"
+              className="relative w-full max-w-md bg-[#0e0e15] border border-blue-500/30 rounded-3xl p-6 sm:p-7 shadow-[0_0_50px_rgba(124,58,237,0.25)] overflow-hidden z-10"
             >
               {/* Top Accent Gradient Bar */}
-              <div className="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-violet-500 via-indigo-500 to-cyan-400" />
+              <div className="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-blue-500 via-sky-500 to-cyan-400" />
 
               {/* Close Button */}
               <button
@@ -97,11 +97,11 @@ export function AuthPromptProvider({ children }: { children: React.ReactNode }) 
               <div className="space-y-5 text-center sm:text-left pt-2">
                 {/* Header Icon + Badge */}
                 <div className="flex flex-col sm:flex-row items-center gap-3">
-                  <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-violet-600/30 via-indigo-600/20 to-cyan-500/30 border border-violet-500/40 flex items-center justify-center text-cyan-300 shadow-md">
+                  <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-blue-600/30 via-sky-600/20 to-cyan-500/30 border border-blue-500/40 flex items-center justify-center text-cyan-300 shadow-md">
                     <Lock className="w-6 h-6 text-cyan-400" />
                   </div>
                   <div>
-                    <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-mono font-semibold bg-violet-500/15 text-violet-300 border border-violet-500/30">
+                    <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-mono font-semibold bg-blue-500/15 text-blue-300 border border-blue-500/30">
                       <Sparkles className="w-3 h-3 text-cyan-400" />
                       <span>Autentikasi Diperlukan</span>
                     </div>
@@ -151,7 +151,7 @@ export function AuthPromptProvider({ children }: { children: React.ReactNode }) 
                   <Link
                     href={loginUrl}
                     onClick={closeAuthPrompt}
-                    className="w-full sm:flex-1 py-3 px-4 rounded-xl text-center text-xs font-bold text-white bg-gradient-to-r from-violet-600 via-indigo-600 to-cyan-500 hover:from-violet-500 hover:to-cyan-400 shadow-lg shadow-violet-600/30 transition flex items-center justify-center gap-2 active:scale-98"
+                    className="w-full sm:flex-1 py-3 px-4 rounded-xl text-center text-xs font-bold text-white bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-500 hover:from-blue-500 hover:to-cyan-400 shadow-lg shadow-blue-600/30 transition flex items-center justify-center gap-2 active:scale-98"
                   >
                     <LogIn className="w-4 h-4" />
                     <span>Login / Masuk</span>

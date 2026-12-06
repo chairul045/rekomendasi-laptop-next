@@ -82,7 +82,7 @@ export default function FeaturedLaptopAdBanner({
     { icon: <Cpu className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />, label: 'Processor', value: currentBanner.processor, color: 'text-slate-800 dark:text-white' },
     { icon: <Monitor className="w-3.5 h-3.5 text-amber-500" />, label: 'GPU / Layanan', value: currentBanner.vga, color: 'text-slate-700 dark:text-amber-300' },
     { icon: <Tag className="w-3.5 h-3.5 text-emerald-600" />, label: 'RAM', value: `${currentBanner.ramGb}GB RAM`, color: 'text-slate-700 dark:text-emerald-300' },
-    { icon: <HardDrive className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400" />, label: 'Storage', value: `${currentBanner.storageGb}GB SSD`, color: 'text-slate-700 dark:text-indigo-300' },
+    { icon: <HardDrive className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />, label: 'Storage', value: `${currentBanner.storageGb}GB SSD`, color: 'text-slate-700 dark:text-blue-300' },
   ];
 
   return (
@@ -92,7 +92,7 @@ export default function FeaturedLaptopAdBanner({
       className="relative overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xs"
     >
       {/* ── Top accent line: Navy & Blue ── */}
-      <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-700 via-indigo-600 to-blue-500" />
+      <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-700 via-blue-500 to-cyan-500" />
 
       <div className="relative z-10 p-5 sm:p-7">
         {/* ── Top Bar ── */}

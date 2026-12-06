@@ -76,7 +76,7 @@ export default function TopsisStepByStepModal({
           onClick={(e) => e.stopPropagation()}
         >
         {/* Colorful top border accent */}
-        <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-violet-500 via-indigo-500 to-cyan-400" />
+        <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-blue-500 via-sky-500 to-cyan-400" />
 
         {/* Modal Header */}
         <div className="p-5 sm:p-6 border-b border-white/10 flex items-center justify-between gap-4">
@@ -89,7 +89,7 @@ export default function TopsisStepByStepModal({
                 <h2 className="text-lg sm:text-xl font-black text-white">
                   Transparansi Algoritma TOPSIS
                 </h2>
-                <span className="text-xs px-2.5 py-0.5 rounded-full bg-violet-950/60 text-violet-300 border border-violet-800/60 font-mono capitalize">
+                <span className="text-xs px-2.5 py-0.5 rounded-full bg-blue-950/60 text-blue-300 border border-blue-800/60 font-mono capitalize">
                   {conditionLabel}
                 </span>
               </div>
@@ -124,7 +124,7 @@ export default function TopsisStepByStepModal({
               onClick={() => setActiveStep(tab.step)}
               className={`px-3 py-1.5 rounded-xl text-xs font-mono font-medium whitespace-nowrap transition cursor-pointer flex items-center gap-1.5 ${
                 activeStep === tab.step
-                  ? 'bg-gradient-to-r from-violet-600 to-indigo-600 text-white shadow-md'
+                  ? 'bg-gradient-to-r from-blue-600 to-sky-600 text-white shadow-md'
                   : 'bg-zinc-900/60 text-zinc-400 hover:text-white hover:bg-zinc-800'
               }`}
             >
@@ -144,7 +144,7 @@ export default function TopsisStepByStepModal({
                   <span>Tahap 1: Pembentukan Matriks Keputusan ($X$)</span>
                 </span>
                 <p className="text-zinc-400 leading-relaxed">
-                  Matriks X (m × n) berisi nilai pengukuran riil dari setiap laptop alternatif
+                  Matriks X (m Ã— n) berisi nilai pengukuran riil dari setiap laptop alternatif
                   terhadap kriteria C1 (Harga), C2 (Performa), C3 (RAM), C4 (Storage), C5 (Baterai), dan C6 (Portabilitas/Bobot).
                 </p>
               </div>
@@ -205,7 +205,7 @@ export default function TopsisStepByStepModal({
                   <span>Tahap 2: Normalisasi Matriks Keputusan ($R$)</span>
                 </span>
                 <p className="text-zinc-400 leading-relaxed font-mono text-[11px]">
-                  Rumus: r_ij = x_ij / √(∑ x_kj²)
+                  Rumus: r_ij = x_ij / âˆš(âˆ‘ x_kjÂ²)
                 </p>
                 <p className="text-zinc-400">
                   Setiap elemen matriks dinormalisasi menjadi skala Euclidean tanpa satuan (0 sampai 1).
@@ -252,11 +252,11 @@ export default function TopsisStepByStepModal({
             <div className="space-y-4">
               <div className="p-4 rounded-2xl bg-zinc-950/70 border border-white/10 space-y-1 text-xs">
                 <span className="font-bold text-white flex items-center gap-1.5">
-                  <Sparkles className="w-4 h-4 text-violet-400" />
+                  <Sparkles className="w-4 h-4 text-blue-400" />
                   <span>Tahap 3: Matriks Ternormalisasi Terbobot ($Y$)</span>
                 </span>
                 <p className="text-zinc-400 leading-relaxed font-mono text-[11px]">
-                  Rumus: y_ij = w_j × r_ij
+                  Rumus: y_ij = w_j Ã— r_ij
                 </p>
                 <p className="text-zinc-400">
                   Hasil normalisasi dikalikan dengan bobot kriteria ($w_j$) yang dihasilkan dari metode Rank Order Centroid (ROC).
@@ -295,7 +295,7 @@ export default function TopsisStepByStepModal({
                         {codes.map((code) => {
                           const val = data.matrixY[item.laptopId]?.[code] ?? 0;
                           return (
-                            <td key={code} className="p-3 font-mono text-violet-300">
+                            <td key={code} className="p-3 font-mono text-blue-300">
                               {val.toFixed(4)}
                             </td>
                           );
@@ -345,7 +345,7 @@ export default function TopsisStepByStepModal({
                     {/* A+ */}
                     <tr className="bg-emerald-950/20">
                       <td className="p-3 font-bold text-emerald-300 font-mono">
-                        Solusi Ideal Positif (A⁺)
+                        Solusi Ideal Positif (Aâº)
                       </td>
                       {codes.map((code) => (
                         <td key={code} className="p-3 font-mono font-bold text-emerald-300">
@@ -356,7 +356,7 @@ export default function TopsisStepByStepModal({
                     {/* A- */}
                     <tr className="bg-rose-950/20">
                       <td className="p-3 font-bold text-rose-300 font-mono">
-                        Solusi Ideal Negatif (A⁻)
+                        Solusi Ideal Negatif (Aâ»)
                       </td>
                       {codes.map((code) => (
                         <td key={code} className="p-3 font-mono font-bold text-rose-300">
@@ -379,8 +379,8 @@ export default function TopsisStepByStepModal({
                   <span>Tahap 5: Perhitungan Jarak Euclidean & Skor Kecocokan ($V_i$)</span>
                 </span>
                 <p className="text-zinc-400 leading-relaxed font-mono text-[11px]">
-                  D_i⁺ = √[ ∑ (y_ij - y_j⁺)² ] &nbsp;|&nbsp; D_i⁻ = √[ ∑ (y_ij - y_j⁻)² ]<br />
-                  V_i = D_i⁻ / (D_i⁺ + D_i⁻)
+                  D_iâº = âˆš[ âˆ‘ (y_ij - y_jâº)Â² ] &nbsp;|&nbsp; D_iâ» = âˆš[ âˆ‘ (y_ij - y_jâ»)Â² ]<br />
+                  V_i = D_iâ» / (D_iâº + D_iâ»)
                 </p>
                 <p className="text-zinc-400">
                   Nilai $V_i$ mendekati 1 menandakan laptop memiliki kedekatan tertinggi dengan solusi ideal terbaik.
@@ -393,8 +393,8 @@ export default function TopsisStepByStepModal({
                     <tr>
                       <th className="p-3">Rank</th>
                       <th className="p-3">Alternatif Laptop</th>
-                      <th className="p-3 font-mono text-emerald-400">Jarak D⁺</th>
-                      <th className="p-3 font-mono text-rose-400">Jarak D⁻</th>
+                      <th className="p-3 font-mono text-emerald-400">Jarak Dâº</th>
+                      <th className="p-3 font-mono text-rose-400">Jarak Dâ»</th>
                       <th className="p-3 font-mono text-cyan-300">Skor Kecocokan (V_i)</th>
                       <th className="p-3 font-mono text-amber-300">Skor Persen</th>
                     </tr>
@@ -406,7 +406,7 @@ export default function TopsisStepByStepModal({
                         className={index === 0 ? 'bg-amber-500/10' : 'hover:bg-white/[0.02]'}
                       >
                         <td className="p-3 font-bold text-white">
-                          {index === 0 ? '🥇 #1' : index === 1 ? '🥈 #2' : index === 2 ? '🥉 #3' : `#${index + 1}`}
+                          {index === 0 ? 'ðŸ¥‡ #1' : index === 1 ? 'ðŸ¥ˆ #2' : index === 2 ? 'ðŸ¥‰ #3' : `#${index + 1}`}
                         </td>
                         <td className="p-3 font-sans font-semibold text-white">
                           <div className="truncate max-w-[240px]">{item.nama}</div>
@@ -432,7 +432,7 @@ export default function TopsisStepByStepModal({
             onClick={() => setActiveStep((prev) => Math.max(1, prev - 1))}
             className="px-4 py-2 rounded-xl bg-zinc-900 hover:bg-zinc-800 disabled:opacity-40 disabled:pointer-events-none text-zinc-300 border border-white/10 transition"
           >
-            ← Tahap Sebelumnya
+            â† Tahap Sebelumnya
           </button>
 
           <span className="text-zinc-500 font-mono">
@@ -443,9 +443,9 @@ export default function TopsisStepByStepModal({
             type="button"
             disabled={activeStep >= 5}
             onClick={() => setActiveStep((prev) => Math.min(5, prev + 1))}
-            className="px-4 py-2 rounded-xl bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 disabled:opacity-40 disabled:pointer-events-none text-white font-bold transition shadow-md"
+            className="px-4 py-2 rounded-xl bg-gradient-to-r from-blue-600 to-sky-600 hover:from-blue-500 hover:to-sky-500 disabled:opacity-40 disabled:pointer-events-none text-white font-bold transition shadow-md"
           >
-            Tahap Selanjutnya →
+            Tahap Selanjutnya â†’
           </button>
         </div>
         </motion.div>

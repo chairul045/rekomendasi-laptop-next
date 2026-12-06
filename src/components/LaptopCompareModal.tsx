@@ -58,7 +58,7 @@ export default function LaptopCompareModal({
           onClick={(e) => e.stopPropagation()}
         >
         {/* Top Accent Line */}
-        <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-blue-700 via-indigo-600 to-blue-500" />
+        <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-blue-700 via-blue-500 to-cyan-500" />
 
         {/* Modal Top Bar */}
         <div className="p-5 sm:p-6 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between gap-4">
@@ -188,7 +188,7 @@ export default function LaptopCompareModal({
                         {l.storageGb != null ? `${l.storageGb} GB` : 'Data belum tersedia'}
                       </span>
                       {isHighest && (
-                        <span className="ml-2 inline-block px-2 py-0.5 rounded text-[10px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-200">
+                        <span className="ml-2 inline-block px-2 py-0.5 rounded text-[10px] font-bold bg-blue-50 text-blue-700 border border-blue-200">
                           SSD Terbesar
                         </span>
                       )}

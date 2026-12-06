@@ -31,7 +31,7 @@ export default function ShopAdBanner() {
       className="relative z-50 w-full px-2 sm:px-4 pt-2 pb-1"
     >
       {/* ── Banner: Navy, Blue, Indigo with 16px Rounded Corners ── */}
-      <div className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-blue-700 via-indigo-600 to-blue-800 text-white shadow-sm">
+      <div className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-blue-700 via-blue-600 to-blue-800 text-white shadow-sm">
         <div className="relative z-10 max-w-7xl mx-auto px-3.5 sm:px-5 py-2.5">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-2.5 md:gap-4">
             {/* Left Block */}

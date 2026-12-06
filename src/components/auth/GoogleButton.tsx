@@ -59,7 +59,7 @@ export default function GoogleButton({
       type="button"
       onClick={handleGoogleOAuth}
       disabled={disabled || loading}
-      className="w-full min-h-[44px] py-2.5 px-4 rounded-xl bg-zinc-900/90 hover:bg-zinc-800/90 text-zinc-100 border border-white/10 hover:border-white/20 transition-all duration-200 flex items-center justify-center gap-3 font-semibold text-xs tracking-wide shadow-sm focus:outline-none focus:ring-2 focus:ring-violet-500/40 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer active:scale-[0.99]"
+      className="w-full min-h-[44px] py-2.5 px-4 rounded-xl bg-zinc-900/90 hover:bg-zinc-800/90 text-zinc-100 border border-white/10 hover:border-white/20 transition-all duration-200 flex items-center justify-center gap-3 font-semibold text-xs tracking-wide shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500/40 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer active:scale-[0.99]"
     >
       {loading ? (
         <>

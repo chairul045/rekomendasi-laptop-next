@@ -5,6 +5,7 @@ import { Toaster } from 'react-hot-toast';
 import { AuthPromptProvider } from '@/components/auth/AuthPromptModal';
 import { ThemeProvider } from '@/components/ThemeProvider';
 import ShopAdBanner from '@/components/ShopAdBanner';
+import MobileBottomNav from '@/components/MobileBottomNav';
 
 export const viewport: Viewport = {
   width: 'device-width',
@@ -41,15 +42,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="id" className={`light h-full ${plusJakartaSans.variable} ${jetbrainsMono.variable}`} suppressHydrationWarning>
       <body className="min-h-full flex flex-col bg-[#f8fafc] text-slate-900 dark:bg-[#0a0f1d] dark:text-slate-100 antialiased selection:bg-blue-600 selection:text-white relative font-sans transition-colors duration-200">
         <ThemeProvider>
-          {/* Subtle ambient lighting - calm navy, indigo, and soft blue tones */}
-          <div className="fixed top-0 left-1/2 -translate-x-1/2 w-[800px] h-[360px] bg-gradient-to-b from-blue-600/10 via-indigo-600/5 to-transparent blur-[120px] pointer-events-none z-0 opacity-40 dark:opacity-70 transition-opacity" />
-          <div className="fixed top-32 right-0 w-[450px] h-[300px] bg-gradient-to-bl from-indigo-500/10 via-blue-500/5 to-transparent blur-[100px] pointer-events-none z-0 opacity-30 dark:opacity-60 transition-opacity" />
+          {/* Subtle ambient lighting - calm navy and soft blue tones */}
+          <div className="fixed top-0 left-1/2 -translate-x-1/2 w-[800px] h-[360px] bg-gradient-to-b from-blue-600/10 via-sky-500/5 to-transparent blur-[120px] pointer-events-none z-0 opacity-40 dark:opacity-70 transition-opacity" />
+          <div className="fixed top-32 right-0 w-[450px] h-[300px] bg-gradient-to-bl from-blue-500/10 via-sky-500/5 to-transparent blur-[100px] pointer-events-none z-0 opacity-30 dark:opacity-60 transition-opacity" />
           <div className="fixed top-64 left-0 w-[400px] h-[300px] bg-gradient-to-tr from-slate-500/5 via-blue-600/5 to-transparent blur-[100px] pointer-events-none z-0 opacity-20 dark:opacity-50 transition-opacity" />
 
           <div className="relative z-10 flex flex-col min-h-screen">
             <ShopAdBanner />
             <AuthPromptProvider>
               {children}
+              <MobileBottomNav />
             </AuthPromptProvider>
           </div>
 

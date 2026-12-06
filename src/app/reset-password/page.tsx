@@ -68,14 +68,14 @@ export default function ResetPasswordPage() {
   return (
     <div className="min-h-screen flex items-center justify-center py-12 px-4 relative z-10">
       <div className="w-full max-w-md relative">
-        <div className="absolute -inset-1 bg-gradient-to-r from-violet-600 via-indigo-600 to-cyan-500 rounded-3xl blur-xl opacity-20" />
+        <div className="absolute -inset-1 bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-500 rounded-3xl blur-xl opacity-20" />
 
         <div className="relative p-8 rounded-3xl bg-[#0e0e15]/95 border border-white/10 shadow-2xl backdrop-blur-2xl">
-          <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-violet-500 via-indigo-500 to-cyan-400 rounded-t-3xl" />
+          <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-blue-500 via-sky-500 to-cyan-400 rounded-t-3xl" />
 
           {/* Header */}
           <div className="text-center mb-6">
-            <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-gradient-to-br from-violet-600/30 to-cyan-500/20 border border-violet-500/30 p-3 mb-3 shadow-[0_0_20px_rgba(124,58,237,0.3)]">
+            <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-gradient-to-br from-blue-600/30 to-cyan-500/20 border border-blue-500/30 p-3 mb-3 shadow-[0_0_20px_rgba(37,99,235,0.3)]">
               <ShieldCheck className="w-7 h-7 text-cyan-300" />
             </div>
             <h1 className="text-2xl font-extrabold text-white tracking-tight">
@@ -103,9 +103,9 @@ export default function ResetPasswordPage() {
               </p>
               <Link
                 href="/login"
-                className="inline-block w-full py-3 px-4 rounded-xl bg-gradient-to-r from-violet-600 via-indigo-600 to-cyan-500 text-white font-bold text-xs tracking-wide shadow-lg text-center"
+                className="inline-block w-full py-3 px-4 rounded-xl bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-500 text-white font-bold text-xs tracking-wide shadow-lg text-center"
               >
-                Masuk Sekarang →
+                Masuk Sekarang â†’
               </Link>
             </div>
           ) : (
@@ -134,7 +134,7 @@ export default function ResetPasswordPage() {
               />
 
               <AuthButton type="submit" loading={loading} loadingText="Menyimpan Kata Sandi...">
-                Simpan Kata Sandi Baru →
+                Simpan Kata Sandi Baru â†’
               </AuthButton>
             </form>
           )}

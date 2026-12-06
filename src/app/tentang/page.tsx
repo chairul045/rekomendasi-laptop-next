@@ -25,12 +25,12 @@ export default function TentangPage() {
 
         <div className="space-y-10">
           <div>
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-medium bg-violet-500/10 text-violet-300 border border-violet-500/20 mb-4">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-medium bg-blue-500/10 text-blue-300 border border-blue-500/20 mb-4">
               <Sparkles className="w-3.5 h-3.5" />
               Sistem Pendukung Keputusan Cerdas
             </span>
             <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-              Tentang <span className="text-transparent bg-clip-text bg-gradient-to-r from-violet-400 to-cyan-300">Lapmatch</span>
+              Tentang <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Lapmatch</span>
             </h1>
             <p className="mt-4 text-sm sm:text-base text-zinc-300 leading-relaxed">
               Lapmatch adalah platform rekomendasi laptop cerdas yang dirancang khusus untuk membantu mahasiswa, pelajar, dan profesional menemukan laptop yang paling cocok dengan kebutuhan spesifik, prioritas komputasi, dan anggaran mereka.
@@ -39,7 +39,7 @@ export default function TentangPage() {
 
           <div className="grid sm:grid-cols-2 gap-4">
             <div className="p-6 rounded-2xl bg-[#0e0e15]/80 border border-white/10 space-y-3">
-              <div className="w-10 h-10 rounded-xl bg-violet-600/20 text-violet-400 flex items-center justify-center border border-violet-500/30">
+              <div className="w-10 h-10 rounded-xl bg-blue-600/20 text-blue-400 flex items-center justify-center border border-blue-500/30">
                 <Target className="w-5 h-5" />
               </div>
               <h2 className="text-base font-bold text-white">Algoritma Multi-Kriteria Presisi</h2>

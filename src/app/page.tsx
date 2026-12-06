@@ -229,7 +229,7 @@ export default async function HomePage() {
                 <h1 className="text-2xl sm:text-3xl font-black text-zinc-900 dark:text-white tracking-tight">
                   Halo, {profile.name}
                 </h1>
-                <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-mono font-semibold bg-violet-500/10 text-violet-700 dark:text-violet-300 border border-violet-500/20 capitalize">
+                <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-mono font-semibold bg-blue-500/10 text-blue-700 dark:text-blue-300 border border-blue-500/20 capitalize">
                   {profile.role}
                 </span>
               </div>
@@ -243,7 +243,7 @@ export default async function HomePage() {
 
         {/* Toko Service Laptop Feature Banner */}
         <HomeSection direction="left" delay={0.15}>
-        <div className="relative overflow-hidden rounded-3xl bg-slate-50 dark:bg-zinc-900/90 border border-slate-200 dark:border-white/10 p-6 sm:p-8 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-6 group hover:border-violet-500/40 transition">
+        <div className="relative overflow-hidden rounded-3xl bg-slate-50 dark:bg-zinc-900/90 border border-slate-200 dark:border-white/10 p-6 sm:p-8 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-6 group hover:border-blue-500/40 transition">
           <div className="space-y-2 max-w-2xl">
             <div className="flex items-center gap-2">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-mono font-bold bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border border-cyan-500/30">
@@ -265,7 +265,7 @@ export default async function HomePage() {
           <div className="flex flex-col sm:flex-row items-center gap-3 shrink-0">
             <Link
               href="/service-laptop"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-gradient-to-r from-violet-600 via-indigo-600 to-cyan-500 hover:from-violet-500 hover:to-cyan-400 text-white font-bold text-xs sm:text-sm transition shadow-lg shadow-violet-600/25 active:scale-95"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-gradient-to-r from-blue-600 via-blue-500 to-cyan-500 hover:from-blue-500 hover:to-cyan-400 text-white font-bold text-xs sm:text-sm transition shadow-lg shadow-blue-600/25 active:scale-95"
             >
               <Wrench className="w-4 h-4" />
               <span>Buka Toko Servis Laptop</span>
@@ -316,13 +316,93 @@ export default async function HomePage() {
               </p>
               <Link
                 href="/questionnaire"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 text-white font-bold text-xs transition shadow-lg shadow-violet-600/20"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-sky-600 hover:from-blue-500 hover:to-sky-500 text-white font-bold text-xs transition shadow-lg shadow-blue-600/20"
               >
-                Isi Kuisioner Sekarang →
+                Isi Kuisioner Sekarang â†’
               </Link>
             </div>
           ) : (
-            <div className="overflow-x-auto">
+            <>
+            {/* Mobile Card List (< md) */}
+            <div className="md:hidden divide-y divide-white/5">
+              {consultationsSerialized.map((item) => {
+                const best = item.hasilTopsis[0];
+                const laptop = best?.laptop;
+                const dateFormatted = new Date(item.tanggalPengisian).toLocaleDateString('id-ID', {
+                  day: 'numeric',
+                  month: 'short',
+                  year: 'numeric',
+                });
+
+                return (
+                  <div key={item.id} className="p-4 space-y-3">
+                    <div className="flex items-start justify-between gap-2">
+                      <div className="min-w-0">
+                        <div className="font-bold text-white font-mono text-sm truncate">
+                          {item.judul ?? `Konsultasi ${item.peruntukan}`}
+                        </div>
+                        <div className="text-[11px] text-cyan-300/90 font-mono flex items-center gap-1.5 mt-0.5">
+                          <Clock className="w-3 h-3 text-cyan-400 shrink-0" />
+                          <span>{dateFormatted}</span>
+                        </div>
+                      </div>
+                      <span className="px-2.5 py-1 rounded-lg text-[11px] font-mono bg-blue-950/40 text-blue-300 border border-blue-800/40 shrink-0">
+                        {item.peruntukan}
+                      </span>
+                    </div>
+
+                    {laptop ? (
+                      <div className="flex items-center gap-3 p-2.5 rounded-xl bg-white/[0.03] border border-white/10">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                          src={getLaptopImageUrl(laptop.brand, laptop.name, laptop.imageUrl)}
+                          alt={laptop.name}
+                          className="w-12 h-12 rounded-xl object-cover border border-white/10 flex-shrink-0"
+                          loading="lazy"
+                        />
+                        <div className="min-w-0 flex-1">
+                          <div className="font-semibold text-white text-xs truncate">
+                            {laptop.name}
+                          </div>
+                          <div className="font-mono font-bold text-emerald-400 text-xs mt-0.5">
+                            {formatRupiah(laptop.price)}
+                          </div>
+                          <div className="flex items-center gap-1.5 mt-1 flex-wrap">
+                            <span
+                              className={`px-1.5 py-0.5 rounded text-[9px] font-mono uppercase ${
+                                laptop.condition === 'second'
+                                  ? 'bg-amber-500/10 text-amber-300 border border-amber-500/20'
+                                  : 'bg-emerald-500/10 text-emerald-300 border border-emerald-500/20'
+                              }`}
+                            >
+                              {laptop.condition}
+                            </span>
+                            {best && (
+                              <span className="text-[10px] text-cyan-300 font-mono">
+                                Skor: {(best.nilaiV * 100).toFixed(1)}%
+                              </span>
+                            )}
+                          </div>
+                        </div>
+                      </div>
+                    ) : (
+                      <div className="text-zinc-500 italic text-xs">Sedang diproses</div>
+                    )}
+
+                    <Link
+                      href={`/recommendation/${item.id}`}
+                      className="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-sky-600 hover:from-blue-500 hover:to-sky-500 text-white font-semibold text-xs transition shadow-sm min-h-[42px]"
+                    >
+                      <span>Lihat Hasil Rekomendasi</span>
+                      <ArrowRight className="w-3.5 h-3.5" />
+                    </Link>
+                  </div>
+                );
+              })}
+            </div>
+
+            {/* Desktop Table (>= md) */}
+            <div className="hidden md:block overflow-x-auto">
               <table className="w-full text-left border-collapse text-xs sm:text-sm">
                 <thead>
                   <tr className="border-b border-white/10 bg-black/40 text-zinc-400 font-mono uppercase text-[11px]">
@@ -396,17 +476,17 @@ export default async function HomePage() {
                           )}
                         </td>
                         <td className="py-4 px-6 font-mono font-bold text-emerald-400 text-xs">
-                          {laptop ? formatRupiah(laptop.price) : '—'}
+                          {laptop ? formatRupiah(laptop.price) : 'â€”'}
                         </td>
                         <td className="py-4 px-6">
-                          <span className="px-2.5 py-1 rounded-lg text-xs font-mono bg-violet-950/40 text-violet-300 border border-violet-800/40">
+                          <span className="px-2.5 py-1 rounded-lg text-xs font-mono bg-blue-950/40 text-blue-300 border border-blue-800/40">
                             {item.peruntukan}
                           </span>
                         </td>
                         <td className="py-4 px-6 text-right">
                           <Link
                             href={`/recommendation/${item.id}`}
-                            className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 text-white font-medium text-xs transition shadow-sm"
+                            className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-gradient-to-r from-blue-600 to-sky-600 hover:from-blue-500 hover:to-sky-500 text-white font-medium text-xs transition shadow-sm"
                           >
                             <span>Lihat Hasil</span>
                             <ArrowRight className="w-3 h-3" />
@@ -418,6 +498,7 @@ export default async function HomePage() {
                 </tbody>
               </table>
             </div>
+            </>
           )}
         </div>
         </HomeSection>

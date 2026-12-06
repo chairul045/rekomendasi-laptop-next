@@ -152,7 +152,7 @@ function LaptopCard({
       className={`rounded-3xl bg-[#0e0e15]/90 border transition-colors duration-300 overflow-hidden backdrop-blur-xl flex flex-col justify-between shadow-2xl card-interactive ${
         rank === 1
           ? 'border-amber-500/50 shadow-[0_0_30px_rgba(245,158,11,0.2)] ring-1 ring-amber-500/40'
-          : 'border-white/10 hover:border-violet-500/30'
+          : 'border-white/10 hover:border-blue-500/30'
       }`}
     >
       {/* Top Banner for Rank 1 */}
@@ -169,7 +169,7 @@ function LaptopCard({
           {/* Laptop Image */}
           <div
             onClick={() => onViewDetail(item.laptop)}
-            className="w-24 h-24 rounded-2xl overflow-hidden bg-zinc-950 border border-white/10 shrink-0 cursor-pointer hover:border-violet-500/50 transition flex items-center justify-center p-1"
+            className="w-24 h-24 rounded-2xl overflow-hidden bg-zinc-950 border border-white/10 shrink-0 cursor-pointer hover:border-blue-500/50 transition flex items-center justify-center p-1"
             title="Klik untuk lihat detail spesifikasi"
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -280,7 +280,7 @@ function LaptopCard({
 
         {/* AI Explanation Box */}
         {explanation && (
-          <div className="rounded-2xl bg-gradient-to-br from-violet-950/40 via-indigo-950/20 to-zinc-950 border border-violet-500/30 p-4 space-y-2 overflow-hidden">
+          <div className="rounded-2xl bg-gradient-to-br from-violet-950/40 via-indigo-950/20 to-zinc-950 border border-blue-500/30 p-4 space-y-2 overflow-hidden">
             <button
               type="button"
               onClick={() => setShowExplain(!showExplain)}
@@ -445,7 +445,7 @@ export default function RecommendationPage() {
         <Navbar />
         <main className="flex-grow flex items-center justify-center py-20">
           <div className="text-center space-y-3">
-            <div className="w-12 h-12 border-4 border-violet-500 border-t-transparent rounded-full animate-spin mx-auto shadow-[0_0_25px_rgba(124,58,237,0.5)]" />
+            <div className="w-12 h-12 border-4 border-blue-500 border-t-transparent rounded-full animate-spin mx-auto shadow-[0_0_25px_rgba(124,58,237,0.5)]" />
             <p className="text-sm font-semibold text-white">Menganalisis rekomendasi Lapmatch...</p>
             <p className="text-xs text-zinc-400">Harap tunggu sebentar</p>
           </div>
@@ -514,7 +514,7 @@ export default function RecommendationPage() {
             <button
               type="button"
               onClick={handlePrint}
-              className="px-3.5 py-2 rounded-xl bg-violet-600/20 hover:bg-violet-600/30 text-violet-300 border border-violet-500/40 text-xs font-bold transition flex items-center gap-1.5 cursor-pointer shadow-sm"
+              className="px-3.5 py-2 rounded-xl bg-violet-600/20 hover:bg-violet-600/30 text-violet-300 border border-blue-500/40 text-xs font-bold transition flex items-center gap-1.5 cursor-pointer shadow-sm"
               title="Cetak atau Simpan sebagai PDF"
             >
               <Printer className="w-3.5 h-3.5" />
@@ -661,7 +661,7 @@ export default function RecommendationPage() {
 
               {/* Penjelasan Intuitif Sederhana (Highlight Prioritas 1) */}
               {topPriority && (
-                <div className="p-4 rounded-2xl bg-gradient-to-r from-violet-950/40 via-zinc-950 to-cyan-950/30 border border-violet-500/20 text-xs space-y-2">
+                <div className="p-4 rounded-2xl bg-gradient-to-r from-violet-950/40 via-zinc-950 to-cyan-950/30 border border-blue-500/20 text-xs space-y-2">
                   <div className="flex items-center gap-2">
                     <span className="text-base">💡</span>
                     <h4 className="font-bold text-white text-xs sm:text-sm">
@@ -791,7 +791,7 @@ export default function RecommendationPage() {
                     Tidak ditemukan unit {activeTab === 'baru' ? 'laptop baru' : 'laptop second'} dalam rentang budget {formatRupiah(jawaban.budgetMin)} - {formatRupiah(jawaban.budgetMax)} dengan filter merek saat ini.
                   </p>
                 </div>
-                <div className="p-3 rounded-2xl bg-violet-950/30 border border-violet-500/20 max-w-md mx-auto text-xs text-violet-300 text-left space-y-1">
+                <div className="p-3 rounded-2xl bg-violet-950/30 border border-blue-500/20 max-w-md mx-auto text-xs text-violet-300 text-left space-y-1">
                   <span className="font-bold text-white block">💡 Saran untuk Anda:</span>
                   <ul className="list-disc list-inside space-y-0.5 text-zinc-300">
                     <li>Coba perlebar rentang anggaran (naikkan batas maksimal).</li>
@@ -900,7 +900,7 @@ export default function RecommendationPage() {
                   onChange={(e) => setComment(e.target.value)}
                   placeholder="Contoh: Rekomendasi #1 sangat pas dengan budget dan kebutuhan coding saya..."
                   rows={2}
-                  className="w-full px-3.5 py-2.5 rounded-2xl bg-zinc-950 border border-white/10 text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-violet-500 transition resize-none"
+                  className="w-full px-3.5 py-2.5 rounded-2xl bg-zinc-950 border border-white/10 text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-blue-500 transition resize-none"
                 />
               </div>
 

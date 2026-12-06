@@ -113,7 +113,7 @@ export default function LandingPage({
         {/* HERO SECTION */}
         <section className="relative pt-12 sm:pt-20 pb-12 overflow-hidden px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto w-full text-center">
           {/* Subtle Ambient Decorative Glow */}
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[340px] bg-gradient-to-tr from-blue-600/15 via-indigo-600/10 to-transparent blur-[120px] pointer-events-none -z-10 animate-pulse-glow" />
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[340px] bg-gradient-to-tr from-blue-600/15 via-sky-500/10 to-transparent blur-[120px] pointer-events-none -z-10 animate-pulse-glow" />
 
           <motion.div
             className="max-w-3xl mx-auto space-y-6"
@@ -135,7 +135,7 @@ export default function LandingPage({
               className="text-3xl sm:text-5xl lg:text-6xl font-black text-slate-900 dark:text-white tracking-tight leading-[1.18]"
             >
               Temukan Laptop Kuliah Terbaik Sesuai{' '}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-blue-700">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-sky-500 to-blue-700">
                 Kebutuhan &amp; Anggaran
               </span>
             </motion.h1>
@@ -184,7 +184,7 @@ export default function LandingPage({
             >
               {[
                 { val: '100+', label: 'Database Laptop', color: 'text-blue-600 dark:text-blue-400' },
-                { val: '6 Kriteria', label: 'Pembobotan ROC', color: 'text-indigo-600 dark:text-indigo-400' },
+                { val: '6 Kriteria', label: 'Pembobotan ROC', color: 'text-blue-600 dark:text-blue-400' },
                 { val: 'Baru & 2nd', label: 'Pilihan Fleksibel', color: 'text-emerald-600 dark:text-emerald-400' },
                 { val: '100%', label: 'Objektif & Ilmiah', color: 'text-amber-600 dark:text-amber-400' },
               ].map((metric, i) => (
@@ -232,7 +232,7 @@ export default function LandingPage({
                 step: '02',
                 title: 'Urutkan Prioritas Kriteria',
                 desc: 'Urutkan kriteria seperti Harga, Prosesor, RAM, SSD, Baterai, dan Portabilitas dengan mudah sesuai preferensi pribadi.',
-                badge: 'bg-indigo-50 text-indigo-700 dark:bg-indigo-950/60 dark:text-indigo-300 border-indigo-200 dark:border-indigo-800',
+                badge: 'bg-blue-50 text-blue-700 dark:bg-blue-950/60 dark:text-blue-300 border-blue-200 dark:border-blue-800',
               },
               {
                 step: '03',
@@ -428,7 +428,7 @@ export default function LandingPage({
 
         {/* FINAL CALL TO ACTION */}
         <section className="px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto w-full text-center">
-          <div className="p-8 sm:p-12 rounded-2xl bg-gradient-to-r from-blue-700 via-indigo-700 to-blue-800 text-white space-y-6 shadow-md relative overflow-hidden">
+          <div className="p-8 sm:p-12 rounded-2xl bg-gradient-to-r from-blue-700 via-blue-600 to-blue-800 text-white space-y-6 shadow-md relative overflow-hidden">
             <div className="relative z-10 space-y-4">
               <h2 className="text-2xl sm:text-4xl font-black text-white">
                 Siap Memilih Laptop Terbaik untuk Perkuliahan Anda?

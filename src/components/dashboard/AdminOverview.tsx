@@ -137,7 +137,7 @@ export default function AdminOverview({
         >
           <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 mb-2">
             <span className="uppercase text-[11px] font-bold tracking-wider">Data Laptop</span>
-            <div className="w-8 h-8 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 border border-indigo-100 dark:border-indigo-900 flex items-center justify-center group-hover:scale-105 transition">
+            <div className="w-8 h-8 rounded-xl bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 border border-blue-100 dark:border-blue-900 flex items-center justify-center group-hover:scale-105 transition">
               <Laptop className="w-4 h-4" />
             </div>
           </div>
@@ -211,8 +211,8 @@ export default function AdminOverview({
             ) : (
               peruntukan.map((item, idx) => {
                 const colors = [
-                  'from-blue-600 to-indigo-600',
-                  'from-indigo-600 to-blue-500',
+                  'from-blue-600 to-sky-600',
+                  'from-sky-600 to-blue-500',
                   'from-blue-500 to-cyan-500',
                   'from-emerald-500 to-teal-500',
                   'from-amber-500 to-orange-500',

@@ -499,7 +499,7 @@ export default function AdminLaptopManager({
           icon={Users}
           label="Total Pengguna"
           value={stats.totalUsers}
-          color="bg-indigo-50 text-indigo-600 dark:bg-indigo-950/60 dark:text-indigo-400"
+          color="bg-blue-50 text-blue-600 dark:bg-blue-950/60 dark:text-blue-400"
         />
         <StatCard
           icon={ClipboardList}

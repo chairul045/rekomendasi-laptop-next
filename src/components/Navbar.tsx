@@ -130,13 +130,13 @@ export default function Navbar({ user: initialUser, historyCount = 0 }: NavbarPr
   return (
     <header className="sticky top-0 z-40 w-full border-b border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-[#0a0f1d]/90 backdrop-blur-md transition-all shadow-sm">
       {/* Top Border Accent Line: Navy & Blue */}
-      <div className="w-full h-[2.5px] bg-gradient-to-r from-blue-700 via-indigo-600 to-blue-500" />
+      <div className="w-full h-[2.5px] bg-gradient-to-r from-blue-700 via-blue-500 to-cyan-500" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
         {/* Brand */}
         <div className="flex items-center gap-6">
           <Link href="/" className="flex items-center gap-3 group">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 p-0.5 shadow-sm group-hover:shadow-md transition duration-200 overflow-hidden shrink-0">
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-blue-700 p-0.5 shadow-sm group-hover:shadow-md transition duration-200 overflow-hidden shrink-0">
               <div className="w-full h-full bg-white dark:bg-[#0f172a] rounded-[10px] overflow-hidden flex items-center justify-center p-1">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
@@ -193,8 +193,8 @@ export default function Navbar({ user: initialUser, historyCount = 0 }: NavbarPr
                 href="/admin"
                 className={`px-3 py-1.5 rounded-xl transition flex items-center gap-1.5 ${
                   pathname.startsWith('/admin')
-                    ? 'text-indigo-700 dark:text-indigo-300 bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-800 font-semibold'
-                    : 'text-indigo-600 dark:text-indigo-400 hover:text-indigo-800 dark:hover:text-indigo-300 hover:bg-indigo-50/50 dark:hover:bg-indigo-950/20'
+                    ? 'text-blue-700 dark:text-blue-300 bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800 font-semibold'
+                    : 'text-blue-600 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300 hover:bg-blue-50/50 dark:hover:bg-blue-950/20'
                 }`}
               >
                 <Shield className="w-3.5 h-3.5" />
@@ -225,7 +225,7 @@ export default function Navbar({ user: initialUser, historyCount = 0 }: NavbarPr
                 className="flex items-center gap-2.5 pl-2 sm:pl-3 border-l border-slate-200 dark:border-slate-800 hover:opacity-90 transition group"
                 title="Buka Profil Akun"
               >
-                <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-600 p-[1px] shadow-sm shrink-0">
+                <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-blue-600 to-blue-700 p-[1px] shadow-sm shrink-0">
                   <div className="w-full h-full rounded-[11px] bg-slate-900 flex items-center justify-center text-xs font-mono font-bold text-blue-200">
                     {currentUser.name ? currentUser.name.substring(0, 2).toUpperCase() : 'U'}
                   </div>
@@ -382,7 +382,7 @@ export default function Navbar({ user: initialUser, historyCount = 0 }: NavbarPr
                 <Link
                   href="/admin"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="block px-3.5 py-3 rounded-xl text-indigo-700 dark:text-indigo-300 font-bold bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-800"
+                  className="block px-3.5 py-3 rounded-xl text-blue-700 dark:text-blue-300 font-bold bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800"
                 >
                   Admin Control Panel
                 </Link>

@@ -146,7 +146,7 @@ export default function HistoryPage() {
           <div className="flex items-center gap-2.5">
             <Link
               href="/questionnaire"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 text-white font-semibold text-xs sm:text-sm transition shadow-lg shadow-violet-600/20 active:scale-[0.98]"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-gradient-to-r from-blue-600 to-sky-600 hover:from-blue-500 hover:to-sky-500 text-white font-semibold text-xs sm:text-sm transition shadow-lg shadow-blue-600/20 active:scale-[0.98]"
             >
               <Plus className="w-4 h-4" />
               <span>Isi Kuisioner Baru</span>
@@ -251,9 +251,9 @@ export default function HistoryPage() {
             {!hasFilter && (
               <Link
                 href="/questionnaire"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-gradient-to-r from-violet-600 to-indigo-600 text-white font-semibold text-xs hover:from-violet-500 hover:to-indigo-500 transition"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-gradient-to-r from-blue-600 to-sky-600 text-white font-semibold text-xs hover:from-blue-500 hover:to-sky-500 transition"
               >
-                Mulai Kuisioner →
+                Mulai Kuisioner â†’
               </Link>
             )}
           </div>
@@ -267,7 +267,7 @@ export default function HistoryPage() {
               return (
                 <div
                   key={item.id}
-                  className="rounded-3xl bg-[#0e0e15]/80 border border-white/10 backdrop-blur-md p-5 flex flex-col justify-between hover:border-violet-500/40 hover:shadow-[0_0_25px_rgba(124,58,237,0.15)] transition duration-300 space-y-4"
+                  className="rounded-3xl bg-[#0e0e15]/80 border border-white/10 backdrop-blur-md p-5 flex flex-col justify-between hover:border-blue-500/40 hover:shadow-[0_0_25px_rgba(124,58,237,0.15)] transition duration-300 space-y-4"
                 >
                   {/* Top Info */}
                   <div className="flex items-start justify-between gap-2 border-b border-white/10 pb-3">
@@ -283,7 +283,7 @@ export default function HistoryPage() {
                         <span>{dateFormatted}</span>
                       </p>
                     </div>
-                    <span className="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-mono capitalize bg-violet-950/40 text-violet-300 border border-violet-800/40">
+                    <span className="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-mono capitalize bg-blue-950/40 text-blue-300 border border-blue-800/40">
                       {item.peruntukan}
                     </span>
                   </div>
@@ -327,13 +327,13 @@ export default function HistoryPage() {
                   <div className="pt-3 border-t border-zinc-800/60">
                     <div className="flex flex-wrap gap-1.5 text-xs">
                       <span className="px-2.5 py-1 rounded bg-zinc-950 text-zinc-300 border border-zinc-800 text-xs">
-                        💰 {Number(item.budgetMin) / 1000000} - {Number(item.budgetMax) / 1000000} Jt
+                        ðŸ’° {Number(item.budgetMin) / 1000000} - {Number(item.budgetMax) / 1000000} Jt
                       </span>
                       <span className="px-2.5 py-1 rounded bg-zinc-950 text-zinc-300 border border-zinc-800 uppercase text-xs">
-                        🏷️ {item.kondisiPilihan}
+                        ðŸ·ï¸ {item.kondisiPilihan}
                       </span>
                       <span className="px-2.5 py-1 rounded bg-zinc-950 text-zinc-300 border border-zinc-800 text-xs">
-                        📅 {item.frekuensiMembawa ?? 'Rutin'}
+                        ðŸ“… {item.frekuensiMembawa ?? 'Rutin'}
                       </span>
                     </div>
                   </div>
@@ -350,7 +350,7 @@ export default function HistoryPage() {
                     </button>
                     <Link
                       href={`/recommendation/${item.id}`}
-                      className="flex-1 min-h-[40px] py-2 px-3 rounded-xl bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 text-white font-bold text-xs transition text-center flex items-center justify-center gap-1.5 shadow-md shadow-violet-600/20"
+                      className="flex-1 min-h-[40px] py-2 px-3 rounded-xl bg-gradient-to-r from-blue-600 to-sky-600 hover:from-blue-500 hover:to-sky-500 text-white font-bold text-xs transition text-center flex items-center justify-center gap-1.5 shadow-md shadow-blue-600/20"
                     >
                       <span>Lihat Hasil Analisis</span>
                       <ArrowRight className="w-3.5 h-3.5" />
