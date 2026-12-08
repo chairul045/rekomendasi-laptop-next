@@ -6,11 +6,16 @@ import { AuthPromptProvider } from '@/components/auth/AuthPromptModal';
 import { ThemeProvider } from '@/components/ThemeProvider';
 import ShopAdBanner from '@/components/ShopAdBanner';
 import MobileBottomNav from '@/components/MobileBottomNav';
+import PwaInstallPrompt from '@/components/PwaInstallPrompt';
 
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   maximumScale: 5,
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#f8fafc' },
+    { media: '(prefers-color-scheme: dark)', color: '#0a0f1d' },
+  ],
 };
 
 const plusJakartaSans = Plus_Jakarta_Sans({
@@ -30,10 +35,20 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: 'Lapmatch - Smart Laptop Matching & Recommendation',
   description: 'Lapmatch: Platform Rekomendasi Laptop Cerdas Mahasiswa Berbasis AI & Algoritma Multi-Kriteria Presisi',
+  applicationName: 'Lapmatch',
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: 'default',
+    title: 'Lapmatch',
+  },
   icons: {
-    icon: '/logo.svg',
-    shortcut: '/logo.svg',
-    apple: '/logo.svg',
+    icon: [
+      { url: '/icons/icon-192x192.png', sizes: '192x192', type: 'image/png' },
+      { url: '/icons/icon-512x512.png', sizes: '512x512', type: 'image/png' },
+      { url: '/logo.svg', type: 'image/svg+xml' },
+    ],
+    shortcut: '/icons/icon-192x192.png',
+    apple: [{ url: '/icons/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
   },
 };
 
@@ -51,6 +66,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <ShopAdBanner />
             <AuthPromptProvider>
               {children}
+              <PwaInstallPrompt />
               <MobileBottomNav />
             </AuthPromptProvider>
           </div>
